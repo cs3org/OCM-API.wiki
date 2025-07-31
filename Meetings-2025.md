@@ -15,7 +15,7 @@
 ### Scribes
 
 * Mahdi Baghbani
-
+* Micke Nordin
 ### Announcements
 
 ### Introductions
