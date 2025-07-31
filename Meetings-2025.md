@@ -49,9 +49,9 @@
 * Giuseppe: We should not break the compatibility, OCM doesn't concern itself with the actual data transfer
 * Giuseppe: Share and Invite cannot be changed, authentication maybe, notification is harder.
 * Micke: We should be weary of breaking compatibility, but we should also make the protocol better. sending the capabilities along would make protocol less chatty, it is worth looking into
-* Pierre Thierry: new clients would implement it and legacy impls would follow later.
+* Pierre Thierry: new clients would implement it, and legacy implementations would follow later.
 * Micke: gradual departure from hard coded paths is a good idea.
 
 #### GitHub notification in mailing list
 * Giuseppe: filter out useless notifications
-* Micke: We can use other tools, downside it we should use a dedicated server or virtual machine.
+* Micke: We can use other tools; the downside is that we should use a dedicated server or virtual machine.
