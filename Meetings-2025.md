@@ -42,6 +42,6 @@
 	- ```json
 		{
 			invitations: "/invitation",
-			share-accept: "/share-accep",
+			share-accept: "/share-accept",
 		}
 		```
