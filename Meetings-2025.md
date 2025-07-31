@@ -33,7 +33,7 @@
 * New logistics
 
 ### Actions
-- We should demonstrate people are intersted so Vienna is better option for the in person BoF.
+- We should demonstrate people are interested so Vienna is better option for the in person BoF.
 - We should keep the momentum as per Andy's email, Micke might go to Montreal or China to have side meeting.
 - Having an online BoF is also and option.
 - We should fork the IETF charter repository into personal spaces. we host it on Micke space.
