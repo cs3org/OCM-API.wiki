@@ -38,6 +38,7 @@
 - Discussing with W3C at next Tuesday 4 PM when Michiel is back, about transferring OCM from W3C to IETF.
 
 ### Discussion
+#### OCM protocol following REST
 * Pierre Thierry: it's a good idea to hint the OCM endpoints in the OCM payloads, following the REST architecture
 	- ```json
 		{
@@ -50,3 +51,7 @@
 * Micke: We should be weary of breaking compatibility, but we should also make the protocol better. sending the capabilities along would make protocol less chatty, it is worth looking into
 * Pierre Thierry: new clients would implement it and legacy impls would follow later.
 * Micke: gradual departure from hard coded paths is a good idea.
+
+#### GitHub notification in mailing list
+* Giuseppe: filter out useless notifications
+* Micke: We can use other tools, downside it we should use a dedicated server or virtual machine.
