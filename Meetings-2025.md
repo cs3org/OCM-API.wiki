@@ -5,3 +5,10 @@
 ### Agenda
 * Debrief of IETF
 * New logistics
+
+### Participants
+Pierre Thierry
+Rasmus Welander
+Guiseppe Lo Presti
+Mahdi Baghbani
+Micke Nordin
