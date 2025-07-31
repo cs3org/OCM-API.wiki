@@ -32,7 +32,7 @@
 	- We were mentions on JMAP WG
 * New logistics
 
-## Actions
+### Actions
 - We should demonstrate people are intersted so Vienna is better option for the in person BoF.
 - We should keep the momentum as per Andy's email, Micke might go to Montreal or China to have side meeting.
 - Having an online BoF is also and option.
