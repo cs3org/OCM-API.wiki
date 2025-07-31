@@ -43,7 +43,7 @@
 	- ```json
 		{
 			invitations: "/invitation",
-			share-accept: "/share-accep",
+			share-accept: "/share-accept",
 		}
 		```
 * Giuseppe: We should not break the compatibility, OCM doesn't concern itself with the actual data transfer
