@@ -36,3 +36,12 @@
 - We should fork the IETF charter repository into personal spaces. we host it on Micke space.
 - We are considering changing the time of weekly meeting.
 - Discussing with W3C at next Tuesday 4 PM when Michiel is back, about transferring OCM from W3C to IETF.
+
+### Discussion
+* Pierre Thierry: it's a good idea to hint the OCM endpoints in the OCM discovery endpoint
+	- ```json
+		{
+			invitations: "/invitation",
+			share-accept: "/share-accep",
+		}
+		```
