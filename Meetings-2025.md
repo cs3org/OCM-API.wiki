@@ -38,7 +38,7 @@
 - Discussing with W3C at next Tuesday 4 PM when Michiel is back, about transferring OCM from W3C to IETF.
 
 ### Discussion
-* Pierre Thierry: it's a good idea to hint the OCM endpoints in the OCM payloads
+* Pierre Thierry: it's a good idea to hint the OCM endpoints in the OCM payloads, following the REST architecture
 	- ```json
 		{
 			invitations: "/invitation",
