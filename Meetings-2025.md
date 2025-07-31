@@ -42,6 +42,8 @@
 	- ```json
 		{
 			invitations: "/invitation",
-			share-accept: "/share-accept",
+			share-accept: "/share-accep",
 		}
 		```
+* Giuseppe: We should not break the compatibility, OCM doesn't concern itself with the actual data transfer
+* Giuseppe: Share and Invite cannot be changed, authentication maybe
