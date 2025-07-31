@@ -46,4 +46,7 @@
 		}
 		```
 * Giuseppe: We should not break the compatibility, OCM doesn't concern itself with the actual data transfer
-* Giuseppe: Share and Invite cannot be changed, authentication maybe
+* Giuseppe: Share and Invite cannot be changed, authentication maybe, notification is harder.
+* Micke: We should be weary of breaking compatibility, but we should also make the protocol better. sending the capabilities along would make protocol less chatty, it is worth looking into
+* Pierre Thierry: new clients would implement it and legacy impls would follow later.
+* Micke: gradual departure from hard coded paths is a good idea.
