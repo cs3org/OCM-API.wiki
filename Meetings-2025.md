@@ -1,14 +1,40 @@
 # Meeting minutes 2025
 
-## 31/07/2025, Zoom
+## Date: 2025-07-31 15:30:00 CEST
+
+### Present
+
+* Giuseppe Lo Presti
+* Micke Nordin
+* Mahdi Baghbani
+* Pierre Thierry
+* Rasmus Welander
+
+### Regrets
+
+* Michiel De Jong
+
+### Scribes
+
+* Micke Nordin
+* Mahdi Baghbani
+
+### Announcements
+
+### Introductions
+
+* Pierre Thierry: developed a decentralized binary format that is related to CBOR.
+
+### Review Action items
 
 ### Agenda
-* Debrief of IETF
+* IETF Meeting 123 Debrief:
+	- We were mentions on JMAP WG
 * New logistics
 
-### Participants
-Pierre Thierry
-Rasmus Welander
-Guiseppe Lo Presti
-Mahdi Baghbani
-Micke Nordin
+## Actions
+- We should demonstrate people are intersted so Vienna is better option for the in person BoF.
+- We should keep the momentum as per Andy's email, Micke might go to Montreal or China to have side meeting.
+- Having an online BoF is also and option.
+- We should fork the IETF charter repository into personal spaces. we host it on Micke space.
+- We are considering changing the time of weekly meeting
