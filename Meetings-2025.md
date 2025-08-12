@@ -25,7 +25,7 @@
 - We should have minimal security section - PR ready for review [#221](https://github.com/cs3org/OCM-API/pull/221)
 - Re-order the sections in IETF I-D, such as Introduction, etc. - PR [#246](https://github.com/cs3org/OCM-API/pull/246)
 - Re-upload the latest changes afterwards to IETF data tracker so people can review.
-- Clean ocn-test-suite, build images in cs3org and use GitHub Actions to build images and push to cs3org GitHub Container Registry ghcr.io
+- Clean ocm-test-suite, build images in cs3org and use GitHub Actions to build images and push to cs3org GitHub Container Registry ghcr.io
 
 ### Discussion
 - We'll wait for Matthias to apply the requested changes for the OCM address PR.
