@@ -21,7 +21,7 @@
 * AOB: https://github.com/cs3org/ocm-test-suite/tree/main/docker/dockerfiles for "external" use
 
 ### Actions
-- Email the IETF about the charter feedback and submit a PR today.
+- Email the IETF mailing list about the charter feedback and submit a PR today.
 - We should have minimal security section - PR ready for review [#221](https://github.com/cs3org/OCM-API/pull/221)
 - Re-order the sections in IETF I-D, such as Introduction, etc. - PR [#246](https://github.com/cs3org/OCM-API/pull/246)
 - Re-upload the latest changes afterwards to IETF data tracker so people can review.
