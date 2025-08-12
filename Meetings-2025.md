@@ -1,4 +1,15 @@
-## Date: 2025-07-31 15:30:00 CEST
+## Date: 2025-08-12 11:00 CEST
+
+### Present
+
+### Agenda
+* Pierre's follow-up from last meeting
+* https://github.com/cs3org/OCM-API/pull/244
+* https://github.com/cs3org/OCM-API/pull/245
+* https://github.com/cs3org/OCM-API/issues/214
+
+
+## Date: 2025-07-31 15:30 CEST
 
 ### Present
 
@@ -17,6 +28,11 @@
 * Mahdi Baghbani
 * Micke Nordin
 
+### Agenda
+* IETF Meeting 123 Debrief:
+	- We were mentioned on JMAP WG
+* New logistics
+
 ### Announcements
 
 ### Introductions
@@ -24,11 +40,6 @@
 * Pierre Thierry: developed a decentralized binary format that is related to CBOR.
 
 ### Review Action items
-
-### Agenda
-* IETF Meeting 123 Debrief:
-	- We were mentions on JMAP WG
-* New logistics
 
 ### Actions
 - We should demonstrate people are interested so Vienna is better option for the in person BoF.
