@@ -3,6 +3,7 @@
 ### Present
 
 ### Agenda
+* IETF charter status
 * Pierre's follow-up from last meeting
 * https://github.com/cs3org/OCM-API/pull/244
 * https://github.com/cs3org/OCM-API/pull/245
