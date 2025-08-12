@@ -31,6 +31,8 @@
 - We'll wait for Matthias to apply the requested changes for the OCM address PR.
 - The line length linter for IETF I-D, CI Job is ready and good.
 - We will wait for Pierre to join a meeting, and continue discussion then.
+- Wait for Tara's response.
+- Contact Sandro and Enrique to see if they are available to work on OCM.
 
 ## Date: 2025-07-31 15:30 CEST
 
