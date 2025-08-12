@@ -5,6 +5,7 @@
 * Giuseppe Lo Presti
 * Micke Nordin
 * Mahdi Baghbani
+* Rasmus Welander
 
 ### Agenda
 * IETF charter status
