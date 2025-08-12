@@ -24,11 +24,11 @@
 - Email the IETF about the charter feedback and submit a PR today.
 - We should have minimal security section
 - Re-order the sections in IETF I-D, such as Introduction, etc.
+- Re-ulpload the latest changes afterwards to IETF data tracker so people can review.
 
 ### Discussion
 - We'll wait for Matthias to apply the requested changes for the OCM address PR.
 - The line length linter for IETF I-D, CI Job is ready and good.
-
 
 ## Date: 2025-07-31 15:30 CEST
 
