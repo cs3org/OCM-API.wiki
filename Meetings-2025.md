@@ -2,6 +2,10 @@
 
 ### Present
 
+* Giuseppe Lo Presti
+* Micke Nordin
+* Mahdi Baghbani
+
 ### Agenda
 * IETF charter status
 * Pierre's follow-up from last meeting
