@@ -23,6 +23,7 @@
 ### Actions
 - Email the IETF about the charter feedback and submit a PR today.
 - We should have minimal security section
+- Re-order the sections in IETF I-D, such as Introduction, etc.
 
 ### Discussion
 - We'll wait for Matthias to apply the requested changes for the OCM address PR.
