@@ -7,6 +7,11 @@
 * [Mahdi Baghbani](https://github.com/MahdiBaghbani)
 * Rasmus Welander
 
+### Scribes
+
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
+* [Micke Nordin](https://github.com/mickenordin)
+
 ### Agenda
 * IETF charter status
 * Pierre's follow-up from last meeting
@@ -40,8 +45,8 @@
 
 ### Scribes
 
-* Mahdi Baghbani
-* Micke Nordin
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
+* [Micke Nordin](https://github.com/mickenordin)
 
 ### Agenda
 * IETF Meeting 123 Debrief:
