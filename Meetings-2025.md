@@ -7,6 +7,7 @@
 * https://github.com/cs3org/OCM-API/pull/244
 * https://github.com/cs3org/OCM-API/pull/245
 * https://github.com/cs3org/OCM-API/issues/214
+* AOB: https://github.com/cs3org/ocm-test-suite/tree/main/docker/dockerfiles for "external" use
 
 
 ## Date: 2025-07-31 15:30 CEST
