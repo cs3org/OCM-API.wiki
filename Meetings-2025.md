@@ -16,7 +16,7 @@
 * AOB: https://github.com/cs3org/ocm-test-suite/tree/main/docker/dockerfiles for "external" use
 
 ### Actions
-- Email the IETF about the charter feedback.
+- Email the IETF about the charter feedback and submit a PR today.
 
 ### Discussion
 - We'll wait for Matthias to apply the requested changes for the OCM address PR.
