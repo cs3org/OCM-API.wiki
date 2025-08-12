@@ -2,9 +2,9 @@
 
 ### Present
 
-* Giuseppe Lo Presti
-* Micke Nordin
-* Mahdi Baghbani
+* [Giuseppe Lo Presti](https://github.com/glpatcern)
+* [Micke Nordin](https://github.com/mickenordin)
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
 * Rasmus Welander
 
 ### Agenda
@@ -17,6 +17,7 @@
 
 ### Actions
 - Email the IETF about the charter feedback and submit a PR today.
+- We should have minimal security section
 
 ### Discussion
 - We'll wait for Matthias to apply the requested changes for the OCM address PR.
@@ -27,15 +28,15 @@
 
 ### Present
 
-* Giuseppe Lo Presti
-* Micke Nordin
-* Mahdi Baghbani
+* [Giuseppe Lo Presti](https://github.com/glpatcern)
+* [Micke Nordin](https://github.com/mickenordin)
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
 * Pierre Thierry
 * Rasmus Welander
 
 ### Regrets
 
-* Michiel De Jong
+* [Michiel De Jong](https://github.com/michielbdejong)
 
 ### Scribes
 
