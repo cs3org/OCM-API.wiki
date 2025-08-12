@@ -15,6 +15,13 @@
 * https://github.com/cs3org/OCM-API/issues/214
 * AOB: https://github.com/cs3org/ocm-test-suite/tree/main/docker/dockerfiles for "external" use
 
+### Actions
+- Email the IETF about the charter feedback.
+
+### Discussion
+- We'll wait for Matthias to apply the requested changes for the OCM address PR.
+- The line length linter for IETF I-D, CI Job is ready and good.
+
 
 ## Date: 2025-07-31 15:30 CEST
 
