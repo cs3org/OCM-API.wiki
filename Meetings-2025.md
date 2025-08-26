@@ -1,3 +1,17 @@
+## Date: 2025-08-26 11:00 CEST
+
+### Present
+
+* [Giuseppe Lo Presti](https://github.com/glpatcern)
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
+* [Rasmus Welander](https://github.com/rawe0)
+
+### Agenda
+* Pierre's follow-up from last meeting?
+* https://github.com/cs3org/OCM-API/pull/268
+* https://github.com/cs3org/OCM-API/issues/271
+
+
 ## Date: 2025-08-12 11:00 CEST
 
 ### Present
