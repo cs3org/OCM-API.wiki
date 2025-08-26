@@ -19,7 +19,7 @@
 
 ### Actions
 - **For Micke or Giuseppe**
-	* Get in contact with "Maxans" (Spelling?) to understand how group sharing is implemented in NextCloud - is this actually federated?
+	* Get in contact with Maxence to understand how group sharing is implemented in NextCloud - is this actually federated?
 ### Discussion
 - WC3 has an issue with intellectual property, we cannot be in both the IETF and WC3, so the WC3 community group will be closed.
 - **Giuseppe:** Reverse engineering how NextCloud does group sharing is not our job, get NextCloud developers involved and see how their implementation works.
