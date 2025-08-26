@@ -8,7 +8,7 @@
 * [Richard Freitag](https://github.com/sunetfreitag)
 
 ### Agenda
-* Pierre's follow-up from last meeting?
+* ~~Pierre's follow-up from last meeting~~
 * https://github.com/cs3org/OCM-API/pull/268
 * https://github.com/cs3org/OCM-API/issues/271
 
@@ -19,12 +19,11 @@
 
 ### Actions
 - **For Micke or Giuseppe**
-	* Get in contact with Maxence to understand how group sharing is implemented in NextCloud - is this actually federated?
+	* Get in contact with Maxence Lange to understand how group sharing is implemented in NextCloud - is this actually federated?
 ### Discussion
-- WC3 has an issue with intellectual property, we cannot be in both the IETF and WC3, so the WC3 community group will be closed.
 - **Giuseppe:** Reverse engineering how NextCloud does group sharing is not our job, get NextCloud developers involved and see how their implementation works.
 - SUNET received funding from GEANT to develop a storage module for SurfResearchCloud and the proposed solution includes OCM. Implementation and specification for group/federated sharing could be done here and the effort can be driven by SUNET.
-- GEANT has a separate proposal to work on OCM related things - to be seen if this will work out, should start in Q2 (?) next year.
+- The W3C Community Group is about to be closed. There's an issue with intellectual property, we cannot be in both the IETF and WC3.
 
 ## Date: 2025-08-12 11:00 CEST
 
