@@ -8,8 +8,13 @@
 * [Rasmus Welander](https://github.com/rawe0)
 
 ### Agenda
+
 * I'd like to close/merge Matthias' [PR](https://github.com/cs3org/OCM-API/pull/268)
-* Review the IETF charter
+* Review the [IETF charter](https://github.com/mickenordin/charters)
+
+### Scribes
+
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
 
 ## Date: 2025-08-26 11:00 CEST
 
@@ -21,6 +26,7 @@
 * [Richard Freitag](https://github.com/sunetfreitag)
 
 ### Agenda
+
 * ~~Pierre's follow-up from last meeting~~
 * https://github.com/cs3org/OCM-API/pull/268
 * https://github.com/cs3org/OCM-API/issues/271
@@ -31,9 +37,12 @@
 * [Giuseppe Lo Presti](https://github.com/glpatcern)
 
 ### Actions
+
 - **For Micke or Giuseppe**
 	* Get in contact with Maxence Lange to understand how group sharing is implemented in NextCloud - is this actually federated?
+
 ### Discussion
+
 - **Giuseppe:** Reverse engineering how NextCloud does group sharing is not our job, get NextCloud developers involved and see how their implementation works.
 - SUNET received funding from GEANT to develop a storage module for SurfResearchCloud and the proposed solution includes OCM. Implementation and specification for group/federated sharing could be done here and the effort can be driven by SUNET.
 - The W3C Community Group is about to be closed. There's an issue with intellectual property, we cannot be in both the IETF and WC3.
@@ -53,6 +62,7 @@
 * [Micke Nordin](https://github.com/mickenordin)
 
 ### Agenda
+
 * IETF charter status
 * Pierre's follow-up from last meeting
 * https://github.com/cs3org/OCM-API/pull/244
@@ -61,6 +71,7 @@
 * AOB: https://github.com/cs3org/ocm-test-suite/tree/main/docker/dockerfiles for "external" use
 
 ### Actions
+
 - Email the IETF mailing list about the charter feedback and submit a PR today. - Done and [done](https://github.com/ietf-artarea/charters/pull/53)
 - We should have minimal security section - PR ready for review [#221](https://github.com/cs3org/OCM-API/pull/221)
 - Re-order the sections in IETF I-D, such as Introduction, etc. - PR [#246](https://github.com/cs3org/OCM-API/pull/246)
@@ -68,6 +79,7 @@
 - Clean ocm-test-suite, build images in cs3org and use GitHub Actions to build images and push to cs3org GitHub Container Registry ghcr.io
 
 ### Discussion
+
 - We'll wait for Matthias to apply the requested changes for the OCM address PR.
 - The line length linter for IETF I-D, CI Job is ready and good.
 - We will wait for Pierre to join a meeting, and continue discussion then.
@@ -94,6 +106,7 @@
 * [Micke Nordin](https://github.com/mickenordin)
 
 ### Agenda
+
 * IETF Meeting 123 Debrief:
 	- We were mentioned on JMAP WG
 * New logistics
@@ -107,6 +120,7 @@
 ### Review Action items
 
 ### Actions
+
 - We should demonstrate people are interested so Vienna is better option for the in person BoF.
 - We should keep the momentum as per Andy's email, Micke might go to Montreal or China to have side meeting.
 - Having an online BoF is also an option.
@@ -115,7 +129,9 @@
 - Discussing with W3C at next Tuesday 4 PM when Michiel is back, about transferring OCM from W3C to IETF.
 
 ### Discussion
+
 #### OCM protocol following REST
+
 * Pierre Thierry: it's a good idea to hint the OCM endpoints in the OCM payloads, following the REST architecture
 	- ```json
 		{
@@ -130,5 +146,6 @@
 * Micke: gradual departure from hard coded paths is a good idea.
 
 #### GitHub notification in mailing list
+
 * Giuseppe: filter out useless notifications
 * Micke: We can use other tools; the downside is that we should use a dedicated server or virtual machine.
