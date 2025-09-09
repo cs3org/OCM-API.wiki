@@ -7,6 +7,10 @@
 * [Mahdi Baghbani](https://github.com/MahdiBaghbani)
 * [Rasmus Welander](https://github.com/rawe0)
 
+### Agenda
+* I'd like to close/merge Matthias' [PR](https://github.com/cs3org/OCM-API/pull/268)
+* Review the IETF charter
+
 ## Date: 2025-08-26 11:00 CEST
 
 ### Present
