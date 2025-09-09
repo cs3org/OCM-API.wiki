@@ -1,3 +1,11 @@
+## Date: 2025-09-09 11:00 CEST
+
+### Present
+
+* [Giuseppe Lo Presti](https://github.com/glpatcern)
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
+* [Rasmus Welander](https://github.com/rawe0)
+
 ## Date: 2025-08-26 11:00 CEST
 
 ### Present
