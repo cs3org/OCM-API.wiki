@@ -13,6 +13,13 @@
 * Review the [IETF charter](https://github.com/mickenordin/charters) [PR](https://github.com/ietf-artarea/charters/pull/53)
 * Request Share [PR](https://github.com/cs3org/OCM-API/pull/194)
 
+### Discussion
+
+- Discuss the funding from Digital Sovereign Agency
+- Federation tester ideas
+- SRV as fallback for `.well-known`
+- Micke and Antoons WAYF app for Nextcloud
+
 ### Scribes
 
 * [Mahdi Baghbani](https://github.com/MahdiBaghbani)
