@@ -10,7 +10,7 @@
 ### Agenda
 
 * I'd like to close/merge Matthias' [PR](https://github.com/cs3org/OCM-API/pull/268)
-* Review the [IETF charter](https://github.com/mickenordin/charters)
+* Review the [IETF charter](https://github.com/mickenordin/charters) [PR](https://github.com/ietf-artarea/charters/pull/53)
 
 ### Scribes
 
