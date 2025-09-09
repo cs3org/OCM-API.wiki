@@ -19,6 +19,7 @@
 - Federation tester ideas
 - SRV as fallback for `.well-known`
 - Micke and Antoons WAYF app for Nextcloud
+- Future presentation of OCM, in IETF Montreal and next CS3 meeting
 
 ### Scribes
 
