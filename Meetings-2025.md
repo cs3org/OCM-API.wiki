@@ -22,7 +22,7 @@
 - Future presentations about OCM:
   - Richard gives today a lightning talk at Nordunet Community Workshop in Copenhagen
   - Micke will attend [IETF 124 Montreal](https://www.ietf.org/meeting/124/) and proposes an HotRFC lightning talk
-  - A [SIG-CISS meeting](https://wiki.geant.org/spaces/CISS/pages/1060601942/16th+SIG-CISS+meeting) is being organized by Geant in Bologna, with focus on Sync&Share and storage federations. Micke and Giuseppe will attend
+  - A [SIG-CISS meeting](https://wiki.geant.org/spaces/CISS/pages/1060601942/16th+SIG-CISS+meeting) is being organized by Geant in Bologna, with focus on Sync&Share and storage federations. Micke and Giuseppe will attend and present the current status of OCM
   - At next CS3 workshop there will be a comprehensive session about those events
 ### Scribes
 
