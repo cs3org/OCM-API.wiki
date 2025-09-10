@@ -21,8 +21,8 @@
 - Micke and Antoons WAYF app for Nextcloud was demonstrated at the EFSS sub-group meeeting of the EOSC federation buildup task force
 - Future presentations about OCM:
   - Richard gives today a lightning talk at Nordunet Community Workshop in Copenhagen
-  - Micke will attend IETF Montreal and proposes an HotRFC lightning talk
-  - A SIG-CISS meeting is being organized by Geant in Bologna, Micke and Giuseppe will attend
+  - Micke will attend [IETF 124 Montreal](https://www.ietf.org/meeting/124/) and proposes an HotRFC lightning talk
+  - A [SIG-CISS meeting](https://wiki.geant.org/spaces/CISS/pages/1060601942/16th+SIG-CISS+meeting) is being organized by Geant in Bologna, Micke and Giuseppe will attend
   - At next CS3 workshop there will be a comprehensive session about those events
 ### Scribes
 
