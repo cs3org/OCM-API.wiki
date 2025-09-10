@@ -9,18 +9,21 @@
 
 ### Agenda
 
-* Close/merge Matthias' [PR](https://github.com/cs3org/OCM-API/pull/268)
-* Review the [IETF charter](https://github.com/mickenordin/charters) [PR](https://github.com/ietf-artarea/charters/pull/53)
-* Request Share [PR](https://github.com/cs3org/OCM-API/pull/194)
+* Close/merge Matthias' [PR](https://github.com/cs3org/OCM-API/pull/268) [Done]
+* Review the [IETF charter](https://github.com/mickenordin/charters) [PR](https://github.com/ietf-artarea/charters/pull/53) [Done]
+* Request Share [PR](https://github.com/cs3org/OCM-API/pull/194) [WIP]
 
 ### Discussion
 
 - Discuss the funding from Digital Sovereign Agency
 - Federation tester ideas
 - Possibility of using DNS SRV records as fallback for `.well-known`
-- Micke and Antoons WAYF app for Nextcloud
-- Future presentation of OCM, in IETF Montreal and next CS3 meeting
-
+- Micke and Antoons WAYF app for Nextcloud was demonstrated at the EFSS sub-group meeeting of the EOSC federation buildup task force
+- Future presentations about OCM:
+  - Richard gives today a lightning talk at Nordunet Community Workshop in Copenhagen
+  - Micke will attend IETF Montreal and proposes an HotRFC lightning talk
+  - A SIG-CISS meeting is being organized by Geant in Bologna, Micke and Giuseppe will attend
+  - At next CS3 workshop there will be a comprehensive session about those events
 ### Scribes
 
 * [Mahdi Baghbani](https://github.com/MahdiBaghbani)
