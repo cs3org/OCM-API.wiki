@@ -19,9 +19,10 @@
 - Federation tester ideas
 - Possibility of using DNS SRV records as fallback for `.well-known`
 - Micke and Antoons WAYF app for Nextcloud was demonstrated at the EFSS sub-group meeeting of the EOSC federation buildup task force
-- Future presentations about OCM:
+- Upcoming presentations about OCM:
   - Richard gives today a lightning talk at Nordunet Community Workshop in Copenhagen
   - Micke will attend [IETF 124 Montreal](https://www.ietf.org/meeting/124/) and proposes an HotRFC lightning talk
+  - In the same days, the [EOSC Symposium](https://eosc.eu/eosc-symposium-2025/#programme) takes place and demos are foreseen
   - A [SIG-CISS meeting](https://wiki.geant.org/spaces/CISS/pages/1060601942/16th+SIG-CISS+meeting) is being organized by Geant in Bologna, with focus on Sync&Share and storage federations. Micke and Giuseppe will attend and present the current status of OCM
   - At next CS3 workshop there will be a comprehensive session about those events
 ### Scribes
