@@ -11,9 +11,11 @@
 * [Mahdi Baghbani](https://github.com/MahdiBaghbani)
 
 ### Agenda
+* Grants for OCM from GEANT and STA
 
 ### Discussion
-
+* Filesender is seeking OCM support
+* rclone and OCM integration for file transfer
 
 ## Date: 2025-09-09 11:00 CEST
 
