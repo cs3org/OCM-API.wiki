@@ -10,6 +10,10 @@
 
 * [Mahdi Baghbani](https://github.com/MahdiBaghbani)
 
+### Agenda
+
+### Discussion
+
 
 ## Date: 2025-09-09 11:00 CEST
 
