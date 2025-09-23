@@ -16,6 +16,7 @@
 ### Discussion
 * Filesender is seeking OCM support
 * rclone and OCM integration for file transfer
+* Reva has a novel way of file transfer with http
 
 ## Date: 2025-09-09 11:00 CEST
 
