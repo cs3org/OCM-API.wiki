@@ -1,3 +1,16 @@
+## Date: 2025-09-23 11:00 CEST
+
+### Present
+
+* [Giuseppe Lo Presti](https://github.com/glpatcern)
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
+* [Rasmus Welander](https://github.com/rawe0)
+
+### Scribes
+
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
+
+
 ## Date: 2025-09-09 11:00 CEST
 
 ### Present
@@ -6,6 +19,10 @@
 * [Micke Nordin](https://github.com/mickenordin)
 * [Mahdi Baghbani](https://github.com/MahdiBaghbani)
 * [Rasmus Welander](https://github.com/rawe0)
+
+### Scribes
+
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
 
 ### Agenda
 
@@ -25,9 +42,6 @@
   - In the same days, the [EOSC Symposium](https://eosc.eu/eosc-symposium-2025/#programme) takes place and demos are foreseen
   - A [SIG-CISS meeting](https://wiki.geant.org/spaces/CISS/pages/1060601942/16th+SIG-CISS+meeting) is being organized by Geant in Bologna, with focus on Sync&Share and storage federations. Micke and Giuseppe will attend and present the current status of OCM
   - At next CS3 workshop there will be a comprehensive session about those events
-### Scribes
-
-* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
 
 ## Date: 2025-08-26 11:00 CEST
 
