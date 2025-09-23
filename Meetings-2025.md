@@ -4,6 +4,7 @@
 
 * [Giuseppe Lo Presti](https://github.com/glpatcern)
 * [Mahdi Baghbani](https://github.com/MahdiBaghbani)
+* [Rasmus Welander](https://github.com/rawe0)
 * Richard Freitag
 
 ### Scribes
