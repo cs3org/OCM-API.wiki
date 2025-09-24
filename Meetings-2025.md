@@ -5,21 +5,21 @@
 * [Giuseppe Lo Presti](https://github.com/glpatcern)
 * [Mahdi Baghbani](https://github.com/MahdiBaghbani)
 * [Rasmus Welander](https://github.com/rawe0)
-* Richard Freitag
+* [Richard Freitag](https://github.com/sunetfreitag)
 
 ### Scribes
 
 * [Mahdi Baghbani](https://github.com/MahdiBaghbani)
 
 ### Agenda
-* Grants for OCM from GEANT and STA
+* Grants for OCM work from GEANT (SUNET) and STA (PonderSource)
 
 ### Discussion
 * Filesender is seeking OCM support
-* rclone and OCM integration for file transfer
-* Reva has a novel way of file transfer with http
-* Rasmus and Data commons also have similar thing to do, fetching data after sharing
-* IETF WG progress and EOSC symposium
+* `rclone` and OCM integration for file transfer: a PoC was done during ScienceMesh, with Reva implementing 3rd-party file transfers with https
+* Data Commons also have similar thing to do, fetching data after sharing
+* IETF WG progress: the WG may be appointed just before or at IETF 124 Montreal
+* EOSC Symposium: demonstrations yet to be defined
 
 ## Date: 2025-09-09 11:00 CEST
 
