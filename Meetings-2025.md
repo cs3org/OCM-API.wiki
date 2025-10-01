@@ -1,21 +1,29 @@
+## Date: 2025-10-02 11:00 CEST
+
+### Present
+* [Giuseppe Lo Presti](https://github.com/glpatcern)
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani) [minutes]
+* [Rasmus Welander](https://github.com/rawe0)
+
+### Agenda
+* Issues and PRs review
+* EOSC EFSS Federation test and next steps
+* STA contract finalization
+
 ## Date: 2025-09-23 11:00 CEST
 
 ### Present
 
 * [Giuseppe Lo Presti](https://github.com/glpatcern)
-* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani) [minutes]
 * [Rasmus Welander](https://github.com/rawe0)
 * [Richard Freitag](https://github.com/sunetfreitag)
-
-### Scribes
-
-* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
 
 ### Agenda
 * Grants for OCM work from GEANT (SUNET) and STA (PonderSource)
 
 ### Discussion
-* Filesender is seeking OCM support
+* FileSender is seeking OCM support
 * `rclone` and OCM integration for file transfer: a PoC was done during ScienceMesh, with Reva implementing 3rd-party file transfers with https
 * Data Commons also have similar thing to do, fetching data after sharing
 * IETF WG progress: the WG may be appointed just before or at IETF 124 Montreal
@@ -25,14 +33,10 @@
 
 ### Present
 
-* [Giuseppe Lo Presti](https://github.com/glpatcern)
+* [Giuseppe Lo Presti](https://github.com/glpatcern) [minutes]
 * [Micke Nordin](https://github.com/mickenordin)
-* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani) [minutes]
 * [Rasmus Welander](https://github.com/rawe0)
-
-### Scribes
-
-* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
 
 ### Agenda
 
@@ -59,7 +63,7 @@
 
 * [Giuseppe Lo Presti](https://github.com/glpatcern)
 * [Mahdi Baghbani](https://github.com/MahdiBaghbani)
-* [Rasmus Welander](https://github.com/rawe0)
+* [Rasmus Welander](https://github.com/rawe0) [minutes]
 * [Richard Freitag](https://github.com/sunetfreitag)
 
 ### Agenda
@@ -67,11 +71,6 @@
 * ~~Pierre's follow-up from last meeting~~
 * https://github.com/cs3org/OCM-API/pull/268
 * https://github.com/cs3org/OCM-API/issues/271
-
-### Scribes
-
-* [Rasmus Welander](https://github.com/rawe0)
-* [Giuseppe Lo Presti](https://github.com/glpatcern)
 
 ### Actions
 
@@ -89,14 +88,9 @@
 ### Present
 
 * [Giuseppe Lo Presti](https://github.com/glpatcern)
-* [Micke Nordin](https://github.com/mickenordin)
-* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
+* [Micke Nordin](https://github.com/mickenordin) [minutes]
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani) [minutes]
 * [Rasmus Welander](https://github.com/rawe0)
-
-### Scribes
-
-* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
-* [Micke Nordin](https://github.com/mickenordin)
 
 ### Agenda
 
@@ -128,8 +122,8 @@
 ### Present
 
 * [Giuseppe Lo Presti](https://github.com/glpatcern)
-* [Micke Nordin](https://github.com/mickenordin)
-* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
+* [Micke Nordin](https://github.com/mickenordin) [minutes]
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani) [minutes]
 * Pierre Thierry
 * [Rasmus Welander](https://github.com/rawe0)
 
@@ -137,24 +131,15 @@
 
 * [Michiel De Jong](https://github.com/michielbdejong)
 
-### Scribes
-
-* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
-* [Micke Nordin](https://github.com/mickenordin)
-
 ### Agenda
 
 * IETF Meeting 123 Debrief:
 	- We were mentioned on JMAP WG
 * New logistics
 
-### Announcements
-
 ### Introductions
 
 * Pierre Thierry: developed a decentralized binary format that is related to CBOR.
-
-### Review Action items
 
 ### Actions
 
