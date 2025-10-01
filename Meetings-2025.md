@@ -18,7 +18,7 @@
 
 ### Present
 
-* [Giuseppe Lo Presti](https://github.com/glpatcern)
+* [Giuseppe Lo Presti](https://github.com/glpatcern) [minutes]
 * [Mahdi Baghbani](https://github.com/MahdiBaghbani) [minutes]
 * [Rasmus Welander](https://github.com/rawe0)
 * [Richard Freitag](https://github.com/sunetfreitag)
@@ -27,9 +27,9 @@
 * Grants for OCM work from GEANT (SUNET) and STA (PonderSource)
 
 ### Discussion
-* FileSender is seeking OCM support
+* [Richard] FileSender is seeking OCM support
 * `rclone` and OCM integration for file transfer: a PoC was done during ScienceMesh, with Reva implementing 3rd-party file transfers with https
-* Data Commons also have similar thing to do, fetching data after sharing
+  * Data Commons also have similar thing to do, fetching data after sharing
 * IETF WG progress: the WG may be appointed just before or at IETF 124 Montreal
 * EOSC Symposium: demonstrations yet to be defined
 
