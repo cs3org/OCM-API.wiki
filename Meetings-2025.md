@@ -7,8 +7,12 @@
 
 ### Agenda
 * Issues and PRs review
-* EOSC EFSS Federation test and next steps
-* STA contract finalization
+  * Invite Token spec
+  * Share to federation
+  * IANA
+  * https://github.com/cs3org/OCM-API/issues/237
+* STA contract finalization: milestones
+* EOSC EFSS Federation test and next steps in preparation for the EOSC Symposium
 
 ## Date: 2025-09-23 11:00 CEST
 
