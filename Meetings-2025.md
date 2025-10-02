@@ -1,4 +1,4 @@
-## Date: 2025-10-02 11:00 CEST
+## Date: 2025-10-07 11:00 CEST
 
 ### Present
 * [Giuseppe Lo Presti](https://github.com/glpatcern)
@@ -11,8 +11,8 @@
   * Share to federation
   * IANA
   * https://github.com/cs3org/OCM-API/issues/237
-* STA contract finalization: milestones
-* EOSC EFSS Federation test and next steps in preparation for the EOSC Symposium
+* EOSC EFSS Federation: test and demo in preparation for the EOSC Symposium
+* STA contract status update
 
 ## Date: 2025-09-23 11:00 CEST
 
