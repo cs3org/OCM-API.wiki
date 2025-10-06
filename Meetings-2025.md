@@ -4,6 +4,7 @@
 * [Giuseppe Lo Presti](https://github.com/glpatcern)
 * [Mahdi Baghbani](https://github.com/MahdiBaghbani) [minutes]
 * [Rasmus Welander](https://github.com/rawe0)
+* [Jörn Dreyer?](https://github.com/butonic)
 
 ### Agenda
 * PRs review
