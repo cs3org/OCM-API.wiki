@@ -6,13 +6,13 @@
 * [Rasmus Welander](https://github.com/rawe0)
 
 ### Agenda
-* Issues and PRs review
-  * Invite Token spec
-  * Share to federation
-  * IANA
-  * https://github.com/cs3org/OCM-API/issues/237
-* EOSC EFSS Federation: test and demo in preparation for the EOSC Symposium
-* STA contract status update
+* PRs review
+  * Invite Token spec, https://github.com/cs3org/OCM-API/pull/282
+  * OCM addresses linking, https://github.com/cs3org/OCM-API/pull/283
+* EOSC EFSS Federation tests, readiness for the EOSC Symposium demo
+  * Invitation: NC <--> CERNBox OK, EOSC EU Node (EEN) needs to trust the federation
+  * Sharing: work in progress, nothing works yet. NC-to-NC works in a non OCM compliant way
+  * Remote access: on hold, depends on Sharing to work
 
 ## Date: 2025-09-23 11:00 CEST
 
