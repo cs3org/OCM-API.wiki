@@ -6,7 +6,7 @@
 * [Mahdi Baghbani](https://github.com/MahdiBaghbani)
 * [Rasmus Welander](https://github.com/rawe0)
 * [Richard Freitag](https://github.com/sunetfreitag)
-* [Jörn Dreyer?](https://github.com/butonic)
+* [Jörn Dreyer](https://github.com/butonic)
 
 ### Agenda
 * PRs review
