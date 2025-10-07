@@ -17,6 +17,7 @@
   * Sharing: work in progress, nothing works yet. NC-to-NC works in a non OCM compliant way
   * Remote access: on hold, depends on Sharing to work
 * OpenCloud implementation (like oCIS) does bearer auth only, so likely to work with CERNBox but not with Nextcloud
+* Discussion about the Invitation flow in the context of OpenCloud
 
 ## Date: 2025-09-23 11:00 CEST
 
