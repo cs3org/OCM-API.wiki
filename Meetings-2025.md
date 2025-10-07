@@ -1,9 +1,11 @@
 ## Date: 2025-10-07 11:00 CEST
 
 ### Present
-* [Giuseppe Lo Presti](https://github.com/glpatcern)
-* [Mahdi Baghbani](https://github.com/MahdiBaghbani) [minutes]
+* [Giuseppe Lo Presti](https://github.com/glpatcern) [minutes]
+* [Micke Nordin](https://github.com/mickenordin)
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
 * [Rasmus Welander](https://github.com/rawe0)
+* [Richard Freitag](https://github.com/sunetfreitag)
 * [Jörn Dreyer?](https://github.com/butonic)
 
 ### Agenda
