@@ -7,12 +7,12 @@
 * [Rasmus Welander](https://github.com/rawe0)
 * [Richard Freitag](https://github.com/sunetfreitag)
 * [Michael Barz](https://github.com/micbar)
-* Klaas Freitag
+* [Klaas Freitag](https://github.com/dragotin)
 
 ### Agenda
 * STA Project contract is signed on the 16:th, and work has started, Mahdi and Enrique are main developers.
 * Working group is well under way at IETF, IESG voting to be done at 23:rd.
- - Micke will represent at IETF 124 at hotrfc:s with video demos.
+  - Micke will represent at IETF 124 at HotRFC's with video demos.
 * New spec version tagged 1.2.2.
 * EOSC EFSS Federation tests, readiness for the EOSC Symposium demo
   - Invitations: Works Nextcloud <-> CERNBox <-> oCIS <-> OpenCloud.
