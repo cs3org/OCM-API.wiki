@@ -1,3 +1,26 @@
+## Date: 2025-10-21 11:00 CEST
+
+### Present
+* [Giuseppe Lo Presti](https://github.com/glpatcern)
+* [Micke Nordin](https://github.com/mickenordin) [minutes]
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
+* [Rasmus Welander](https://github.com/rawe0)
+* [Richard Freitag](https://github.com/sunetfreitag)
+* [Michael Barz](https://github.com/micbar)
+* Klaas Freitag
+
+### Agenda
+* STA Project contract is signed on the 16:th, and work has started, Mahdi and Enrique are main developers.
+* Working group is well under way at IETF, IESG voting to be done at 23:rd.
+ - Micke will represent at IETF 124 at hotrfc:s with video demos.
+* New spec version tagged 1.2.2.
+* EOSC EFSS Federation tests, readiness for the EOSC Symposium demo
+  - Invitations: Works Nextcloud <-> CERNBox <-> oCIS <-> OpenCloud.
+  - Shares: Works Nextcloud <-> CERNBox, CERNBox <-> oCIS/OpenCloud, but not Nextcloud <-> oCIS/OpenCloud.
+* OpenCloud will set up a node and we will record some videos on it.
+* Spec: should we expire shares/invite?
+  - We will use IETF mailing list/ Github discussions to discuss.
+
 ## Date: 2025-10-07 11:00 CEST
 
 ### Present
