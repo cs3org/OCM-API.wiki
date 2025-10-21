@@ -9,7 +9,7 @@
 * [Michael Barz](https://github.com/micbar)
 * [Klaas Freitag](https://github.com/dragotin)
 
-### Agenda
+### Discussion
 * STA Project contract is signed on the 16:th, and work has started, Mahdi and Enrique are main developers.
 * Working group is well under way at IETF, IESG voting to be done at 23:rd.
   - Micke will represent at IETF 124 at HotRFC's with video demos.
@@ -32,6 +32,10 @@
 * [Jörn Dreyer](https://github.com/butonic)
 
 ### Agenda
+* PRs review
+* EOSC EFSS Federation tests, readiness for the EOSC Symposium demo
+
+### Discussion
 * PRs review
   * Invite Token spec, https://github.com/cs3org/OCM-API/pull/282
   * OCM addresses linking, https://github.com/cs3org/OCM-API/pull/283
