@@ -1,3 +1,20 @@
+## Date: 2025-11-04 11:00 CET
+
+### Present
+* [Giuseppe Lo Presti](https://github.com/glpatcern)
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
+* [Rasmus Welander](https://github.com/rawe0)
+* [Michael Barz](https://github.com/micbar)
+* [Enrique P. Arnaud](https://github.com/enriquepablo)
+
+### Agenda
+* STA work status update [Enrique and Mahdi]
+* EOSC Symposium presentations at https://indico.cern.ch/event/1543880/timetable
+* IETF WG interim meeting
+
+### Discussion
+
+
 ## Date: 2025-10-21 11:00 CEST
 
 ### Present
