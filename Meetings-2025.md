@@ -9,6 +9,7 @@
 * [Enrique P. Arnaud](https://github.com/enriquepablo)
 * [Julian Koberg](https://github.com/kobergj)
 * [Richard Freitag](https://github.com/sunetfreitag)
+* [Jörn Dreyer](https://github.com/butonic)
 
 ### Agenda
 * STA work status update [Enrique and Mahdi]
