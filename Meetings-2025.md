@@ -17,7 +17,7 @@
 
 ### Discussion
 * Enrique: started to deploy Nextcloud
-* Mahdi: good discussions with Joern and Giuseppe for the WAYF implementation and the protections to be implemented in Reva against attacks
+* Mahdi: good discussions with Joern and Giuseppe for the WAYF implementation and the protections to be implemented in Reva against attacks. Several PRs were opened, all linked from https://github.com/cs3org/OCM-STA/issues/1 including videos demonstrating the UI interactions
 * Joern: PRs in OpenCloud could be merged rapidly, make them "Ready for review"
 * Mahdi: an OCM reference implementation could be done in Go, in such a way that all Reva implementations could benefit from it
 * Giuseppe: videos well appreciated at the EOSC Symposium (credits to Richard!), could be reused in future events. Richard: could also be improved, the GUI is always very similar between the different vendors, some visual clue about the fact that we run a federation of sites would be beneficial. Giuseppe: the CERN folks produced a video about federated workflows with [REANA](https://reana.io), where a map of Europe with the different sites is featured
