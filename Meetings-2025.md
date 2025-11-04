@@ -5,14 +5,23 @@
 * [Mahdi Baghbani](https://github.com/MahdiBaghbani)
 * [Rasmus Welander](https://github.com/rawe0)
 * [Michael Barz](https://github.com/micbar)
+* [Klaas Freitag](https://github.com/dragotin)
 * [Enrique P. Arnaud](https://github.com/enriquepablo)
+* [Julian Koberg](https://github.com/kobergj)
+* [Richard Freitag](https://github.com/sunetfreitag)
 
 ### Agenda
 * STA work status update [Enrique and Mahdi]
 * EOSC Symposium presentations at https://indico.cern.ch/event/1543880/timetable
-* IETF WG interim meeting
+* IETF 124 and WG interim meeting
 
 ### Discussion
+* Enrique: started to deploy Nextcloud
+* Mahdi: good discussions with Joern and Giuseppe for the WAYF implementation and the protections to be implemented in Reva against attacks
+* Joern: PRs in OpenCloud could be merged rapidly, make them "Ready for review"
+* Mahdi: an OCM reference implementation could be done in Go, in such a way that all Reva implementations could benefit from it
+* Giuseppe: videos well appreciated at the EOSC Symposium (credits to Richard!), could be reused in future events. Richard: could also be improved, the GUI is always very similar between the different vendors, some visual clue about the fact that we run a federation of sites would be beneficial. Giuseppe: the CERN folks produced a video about federated workflows with [REANA](https://reana.io), where a map of Europe with the different sites is featured
+* IETF WG interim meeting: Giuseppe will send a doodle to agree on a date for the meeting, which will take place at around 16.30-17.00 CET to allow for participation from the US West Coast.
 
 
 ## Date: 2025-10-21 11:00 CEST
