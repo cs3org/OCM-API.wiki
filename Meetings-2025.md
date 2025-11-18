@@ -27,7 +27,7 @@
 - Giuseppe: we can switch Nextcloud to use our fork for short time just to show it works
 - Giuseppe: Reviewing the [maturity of OCM and readiness of implementations](https://github.com/cs3org/OCM-API/wiki/Implementations-readiness-and-spec-maturity)
 - Micke: I can mention the new concepts and receive opinions about them (e.g: ro-crate, code, request share, journaling etc)
-- Mike: My intention is to present 3-4 presentations on interim meeting.
+- Micke: My intention is to present 3-4 presentations on interim meeting.
 
 ## Date: 2025-11-04 11:00 CET
 
