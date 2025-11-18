@@ -1,7 +1,7 @@
 ## Date: 2025-11-18 11:00 CET
 
 ### Agenda
-* IETF WG meeting: Tue Nov 25th at 16:30 CET. Presentations?
+* IETF WG meeting: Tue Nov 25th at 16:30 CET. What about presentations?
 * Feedback from EOSC WG and what's next
 * STA work status update [Enrique and Mahdi]
 * https://github.com/cs3org/OCM-API/pull/290
@@ -19,12 +19,12 @@
 - Maxence would probably join from the Nextcloud side in the IETF interim meeting.
 - We can give the chairs the slides for presentation so they can queue on the interim.
 - We should present the changes between draft 7 and 8, Micke would do the presentation.
-- We need to work on the delete share OCM notifications, Nextcloud is capable of this, others not really.
-- There isn't cross tests to see how this would work between different EFSS.
+- We need to work on the delete share OCM notifications, Nextcloud is capable of this, others possibly, but interoperability was never proved.
+  - There isn't cross tests to see how this would work between different EFSS.
 - The Nextcloud and CERNBox, OpenCloud, oCIS, are ready for WAYF tests.
-- Enrique: the fix needs patches for Sabre and Guzzle
-- Micke: my idea is to open a PR from CS3 org, so we can work on it
-- Giuseppe: we can switch Nextcloud to use our fork for short time just to show it works
+- Enrique: the fix needs patches for Sabre and Guzzle; Guzzle needs a PR
+  - Micke: my idea is to open a PR from CS3 org, so we can work on it. Giuseppe to fork it (Done: https://github.com/cs3org/guzzle)
+  - Giuseppe: we can switch Nextcloud to use our fork for short time just to show it works
 - Giuseppe: Reviewing the [maturity of OCM and readiness of implementations](https://github.com/cs3org/OCM-API/wiki/Implementations-readiness-and-spec-maturity)
 - Micke: I can mention the new concepts and receive opinions about them (e.g: ro-crate, code, request share, journaling etc)
 - Micke: My intention is to present 3-4 presentations on interim meeting.
