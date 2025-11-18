@@ -4,7 +4,7 @@ This page summarizes the current understanding of different aspects of the OCM s
 | ------------------------------------------------ | ---------- | -------------------------------------------------------------------- |
 | Discovery endpoint                               | Production | CERNBox on v1.2 format, all other implementations on v1.1            |
 | Invite endpoint                                  | Production | All known implementations can interoperate                           |
-| Sharing of Files/Folders via `webdav`            | Production |                                                                      |
+| Sharing of Files/Folders via `webdav`            | Production | Most implementations interoperate, with different auth methods       |
 | Notifications of changes to shares               | Production | Implemented by Nextcloud and oCIS, interoperability to be validated  |
 | Sharing of Telcos via `talk`                     | Production | Implemented by Nextcloud only                                        |
 | Sharing of Files via `webapp`                    | Prototype  | Demonstrated by CERNBox only                                         |
