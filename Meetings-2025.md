@@ -1,4 +1,17 @@
+## Date: 2025-11-18 11:00 CET
+
+### Agenda
+* STA work status update [Enrique and Mahdi]
+* IETF WG meeting: Tue Nov 25th at 16:30 CET
+* Feedback from EOSC WG
+
+
 ## Date: 2025-11-04 11:00 CET
+
+### Agenda
+* STA work status update [Enrique and Mahdi]
+* EOSC Symposium presentations at https://indico.cern.ch/event/1543880/timetable
+* IETF 124 and WG interim meeting
 
 ### Present
 * [Giuseppe Lo Presti](https://github.com/glpatcern)
@@ -10,11 +23,6 @@
 * [Julian Koberg](https://github.com/kobergj)
 * [Richard Freitag](https://github.com/sunetfreitag)
 * [Jörn Dreyer](https://github.com/butonic)
-
-### Agenda
-* STA work status update [Enrique and Mahdi]
-* EOSC Symposium presentations at https://indico.cern.ch/event/1543880/timetable
-* IETF 124 and WG interim meeting
 
 ### Discussion
 * Enrique: started to deploy Nextcloud
