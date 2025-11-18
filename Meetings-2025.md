@@ -15,6 +15,21 @@
 * [Enrique P. Arnaud](https://github.com/enriquepablo)
 * [Richard Freitag](https://github.com/sunetfreitag)
 
+### Discussion
+Maxence would probably join from the Nextcloud side in the IETF interim meeting.
+We can give the chairs the slides for presentation so they can queue on the interim.
+We should present the changes between draft 7 and 8, Micke would do the presentation.
+We need to work on the delete share OCM notifications, Nextcloud is capable of this, others not really.
+There isn't cross tests to see how this would work between different EFSS.
+The Nextcloud and CERNBox, OpenCloud, oCIS, are ready for WAYF tests.
+
+
+
+
+
+
+
+
 
 ## Date: 2025-11-04 11:00 CET
 
