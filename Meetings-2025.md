@@ -7,8 +7,6 @@
 * https://github.com/cs3org/OCM-API/pull/290
 
 ### Present
-* [Giuseppe Lo Presti](https://github.com/glpatcern)
-* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
 
 
 ## Date: 2025-11-04 11:00 CET
