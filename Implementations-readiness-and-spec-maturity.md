@@ -16,7 +16,7 @@ This page summarizes the current understanding of different aspects of the OCM s
 | Sharing of Maps via custom GIS-specific protocol | Dev        | Being developed in connection with Open Geospatial Consortium (OGC)  |
 | Requesting to share                              | [Spec PR](https://github.com/cs3org/OCM-API/pull/194) | -                         |
 | Publishing of datasets                           | [Spec PR](https://github.com/cs3org/OCM-API/pull/196) | -                         |
-| OCM Journaling / listing shares                  | [Discussion](https://github.com/cs3org/OCM-API/discussions/219) | -               |
+| Journaling / listing shares                      | [Discussion](https://github.com/cs3org/OCM-API/discussions/219) | -               |
 | DNS-based discovery via TXT records              | [Issue](https://github.com/cs3org/OCM-API/issues/141) | Prototyped in the spec    |
 | Sharing of Files/Folders via `scp`               | [Issue](https://github.com/cs3org/OCM-API/issues/277) | -                         |
 | Sharing to groups or federations                 | [Issue](https://github.com/cs3org/OCM-API/issues/270) | -                         |
