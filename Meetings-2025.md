@@ -16,12 +16,19 @@
 * [Richard Freitag](https://github.com/sunetfreitag)
 
 ### Discussion
-Maxence would probably join from the Nextcloud side in the IETF interim meeting.
-We can give the chairs the slides for presentation so they can queue on the interim.
-We should present the changes between draft 7 and 8, Micke would do the presentation.
-We need to work on the delete share OCM notifications, Nextcloud is capable of this, others not really.
-There isn't cross tests to see how this would work between different EFSS.
-The Nextcloud and CERNBox, OpenCloud, oCIS, are ready for WAYF tests.
+- Maxence would probably join from the Nextcloud side in the IETF interim meeting.
+- We can give the chairs the slides for presentation so they can queue on the interim.
+- We should present the changes between draft 7 and 8, Micke would do the presentation.
+- We need to work on the delete share OCM notifications, Nextcloud is capable of this, others not really.
+- There isn't cross tests to see how this would work between different EFSS.
+- The Nextcloud and CERNBox, OpenCloud, oCIS, are ready for WAYF tests.
+- Enrique: the fix needs patches for Sabre and Guzzle
+- Micke: my idea is to open a PR from CS3 org, so we can work on it
+- Giuseppe: we can switch Nextcloud to use our fork for short time just to show it works
+
+
+
+
 
 
 
