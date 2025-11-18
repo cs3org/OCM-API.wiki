@@ -31,6 +31,7 @@
 - Giuseppe: Major version change happens if we obsolete the basic auth.
 - JMAP is interested to use OCM in server-to-server communication.
 - JsContact and JMAP has joint meeting to discuss it. the reply you get from OCM contact response is very rudimentary, we would benefit from a richer response using JsContact.
+- Mahdi: I've made a multi Reva docker setup, it works with some minor issues about [localfs](https://github.com/cs3org/reva/pull/5404)
 
 ## Date: 2025-11-04 11:00 CET
 
