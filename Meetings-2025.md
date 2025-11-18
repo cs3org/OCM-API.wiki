@@ -2,6 +2,7 @@
 
 ### Agenda
 * STA work status update [Enrique and Mahdi]
+* https://github.com/cs3org/OCM-API/pull/290
 * IETF WG meeting: Tue Nov 25th at 16:30 CET
 * Feedback from EOSC WG
 
