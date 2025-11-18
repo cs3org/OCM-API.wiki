@@ -1,10 +1,14 @@
 ## Date: 2025-11-18 11:00 CET
 
 ### Agenda
+* IETF WG meeting: Tue Nov 25th at 16:30 CET. Presentations?
+* Feedback from EOSC WG and what's next
 * STA work status update [Enrique and Mahdi]
 * https://github.com/cs3org/OCM-API/pull/290
-* IETF WG meeting: Tue Nov 25th at 16:30 CET
-* Feedback from EOSC WG
+
+### Present
+* [Giuseppe Lo Presti](https://github.com/glpatcern)
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
 
 
 ## Date: 2025-11-04 11:00 CET
