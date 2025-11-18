@@ -5,8 +5,15 @@
 * Feedback from EOSC WG and what's next
 * STA work status update [Enrique and Mahdi]
 * https://github.com/cs3org/OCM-API/pull/290
+* https://github.com/cs3org/OCM-API/wiki/Implementations-readiness-and-spec-maturity
 
 ### Present
+* [Giuseppe Lo Presti](https://github.com/glpatcern)
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
+* [Rasmus Welander](https://github.com/rawe0)
+* [Klaas Freitag](https://github.com/dragotin)
+* [Enrique P. Arnaud](https://github.com/enriquepablo)
+* [Richard Freitag](https://github.com/sunetfreitag)
 
 
 ## Date: 2025-11-04 11:00 CET
