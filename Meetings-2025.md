@@ -11,9 +11,11 @@
 * [Giuseppe Lo Presti](https://github.com/glpatcern)
 * [Mahdi Baghbani](https://github.com/MahdiBaghbani)
 * [Rasmus Welander](https://github.com/rawe0)
+* [Michael Barz](https://github.com/micbar)
 * [Klaas Freitag](https://github.com/dragotin)
 * [Enrique P. Arnaud](https://github.com/enriquepablo)
 * [Richard Freitag](https://github.com/sunetfreitag)
+* [Jörn Dreyer](https://github.com/butonic)
 
 ### Discussion
 - Maxence would probably join from the Nextcloud side in the IETF interim meeting.
