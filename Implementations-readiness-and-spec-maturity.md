@@ -14,9 +14,9 @@ This page summarizes the current understanding of different aspects of the OCM s
 | Enforce `must-exchange-token` requirement        | Dev        | Being developed in Nextcloud                                         |
 | Sharing of RO-Crates                             | Dev        | Being developed in CERNBox for EOSC                                  |
 | Sharing of Maps via custom GIS-specific protocol | Dev        | Being developed in connection with Open Geospatial Consortium (OGC)  |
-| Requesting to share                              | [Spec PR](https://github.com/cs3org/OCM-API/pull/194) | -                         |
-| Publishing of datasets                           | [Spec PR](https://github.com/cs3org/OCM-API/pull/196) | -                         |
-| Journaling / listing shares                      | [Discussion](https://github.com/cs3org/OCM-API/discussions/219) | -               |
-| DNS-based discovery via TXT records              | [Issue](https://github.com/cs3org/OCM-API/issues/141) | Prototyped in the spec    |
-| Sharing of Files/Folders via `scp`               | [Issue](https://github.com/cs3org/OCM-API/issues/277) | -                         |
-| Sharing to groups or federations                 | [Issue](https://github.com/cs3org/OCM-API/issues/270) | -                         |
+| [Requesting to share](https://github.com/cs3org/OCM-API/pull/194) | Early concept | -                                                |
+| [Publishing of datasets](https://github.com/cs3org/OCM-API/pull/196) | Early concept | -                                             |
+| [Journaling / listing shares](https://github.com/cs3org/OCM-API/discussions/219) | Early concept | Spec to be written                |
+| DNS-based discovery via TXT records [Issue](https://github.com/cs3org/OCM-API/issues/141) | Prototype | Was in the spec, no impl.    |
+| Sharing of Files/Folders via `scp` [Issue](https://github.com/cs3org/OCM-API/issues/277) | Concept | Needs formalization             |
+| Sharing to groups or federations [Issue](https://github.com/cs3org/OCM-API/issues/270) | Early concept | Discussions ongoing         |
