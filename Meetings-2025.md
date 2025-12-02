@@ -13,6 +13,11 @@
   - Http-Sig must be ironed out, only implementation (Nextcloud) uses obsolet format. Discussion on mailing list welcome.
 
 ### Present
+* [Giuseppe Lo Presti](https://github.com/glpatcern)
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
+* [Rasmus Welander](https://github.com/rawe0)
+* [Enrique P. Arnaud](https://github.com/enriquepablo)
+* [Richard Freitag](https://github.com/sunetfreitag)
 
 ### Discussion
 
