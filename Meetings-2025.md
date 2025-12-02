@@ -5,12 +5,11 @@
 * IETF WG updates
 * Upcoming [SIG-CISS meeting in Bologna](https://events.geant.org/event/1939)
 * Spec issues and developments
-
-  -  Code Flow property discussion, do we rename sharedSecret?
+  - Code Flow property discussion, do we rename sharedSecret?
   - https://github.com/cs3org/OCM-API/pull/297 - Needs review and input, not ready for merging, but will benefit from input.
   - https://github.com/cs3org/OCM-API/pull/304
   - https://github.com/cs3org/OCM-API/pull/290 - Needs to be fixed with JS Web Signatures, suggestions for wording welcome.
-  - Http-Sig must be ironed out, only implementation (Nextcloud) uses obsolet format. Discussion on mailing list welcome.
+  - Http-Sig must be ironed out, only implementation (Nextcloud) uses obsolete format. Discussion on mailing list welcome.
 
 ### Present
 * [Giuseppe Lo Presti](https://github.com/glpatcern)
@@ -21,8 +20,19 @@
 
 ### Discussion
 
-* sharedSecret renaming
+* STA work update
+  - Enrique: exchange token logic is there, the `/token` endpoint is hard-coded for now. There's also a patch in the webdav client. PR upstream? Enrique will create it.
+    - Giuseppe: the incoming share must be parsed in the new format in order to look for the `requirements`
+  - Mahdi: CERNBox works with LocalFS and UI. Working in multiple milestones at the same time.
+    - Issue with memory-hungry components for the CI (Reva, Cypress, ...), but we are using custom GitHub runners so should work.
+  - Richard: we could also use the Sunet Research Cloud infrastructure here
+* `sharedSecret` renaming
   - Micke doesn't mind too much, rename to refreshToken if others think it is a good idea. Rough consensus is more important that the name of the key, so we can move on with Nextcloud implementation.
+  - Out of the presents, we have 4 votes for `refreshToken` and 1 abstention.
+* Spec issues
+  - Giuseppe proposes to merge https://github.com/cs3org/OCM-API/pull/304 and in general concurs that having JSON payload specifications described in JSON format is good as they can be embedded in the Draft. To be seen how to keep the OpenAPI spec.
+* AOB
+  - Mahdi: the meshdir provider in Reva is now obsoleted by the directory service, could be dropped. Giuseppe: yes for cs3 Reva, whereas in oCIS it is likely used in production. Could be proposed, anyway this was not part of OCM.
 
 ## Date: 2025-11-18 11:00 CET
 
