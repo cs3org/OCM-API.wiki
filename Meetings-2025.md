@@ -8,8 +8,8 @@
 
   -  Code Flow property discussion, do we rename sharedSecret?
   - https://github.com/cs3org/OCM-API/pull/297 - Needs review and input, not ready for merging, but will benefit from input.
- - https://github.com/cs3org/OCM-API/pull/304
- - https://github.com/cs3org/OCM-API/pull/290 - Needs to be fixed with JS Web Signatures, suggestions for wording welcome.
+  - https://github.com/cs3org/OCM-API/pull/304
+  - https://github.com/cs3org/OCM-API/pull/290 - Needs to be fixed with JS Web Signatures, suggestions for wording welcome.
 * Http-Sig must be ironed out, only implementation (Nextcloud) uses obsolet format. Discussion on mailing list welcome.
 
 ### Present
