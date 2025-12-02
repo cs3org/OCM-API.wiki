@@ -4,7 +4,7 @@
 * STA work status update [Enrique and Mahdi]
 * IETF WG updates
 * Upcoming [SIG-CISS meeting in Bologna](https://events.geant.org/event/1939)
-* https://github.com/cs3org/OCM-API/pull/297
+* https://github.com/cs3org/OCM-API/pull/297 - Needs review and input, not ready for merging, but will benefit from input.
 * https://github.com/cs3org/OCM-API/pull/304
 * https://github.com/cs3org/OCM-API/pull/290
 
