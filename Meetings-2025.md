@@ -26,10 +26,10 @@
   - Mahdi: CERNBox works with LocalFS and UI. Working in multiple milestones at the same time.
     - Issue with memory-hungry components for the CI (Reva, Cypress, ...), but we are using custom GitHub runners so should work.
   - Richard: we could also use the Sunet Research Cloud infrastructure here
-* `sharedSecret` renaming
-  - Micke doesn't mind too much, rename to refreshToken if others think it is a good idea. Rough consensus is more important that the name of the key, so we can move on with Nextcloud implementation.
-  - Out of the presents, we have 4 votes for `refreshToken` and 1 abstention.
 * Spec issues
+  - `sharedSecret` renaming
+    - Micke doesn't mind too much, rename to refreshToken if others think it is a good idea. Rough consensus is more important that the name of the key, so we can move on with Nextcloud implementation.
+    - Out of the presents, we have 4 votes for `refreshToken` and 1 abstention.
   - Giuseppe proposes to merge https://github.com/cs3org/OCM-API/pull/304 and in general concurs that having JSON payload specifications described in JSON format is good as they can be embedded in the Draft. To be seen how to keep the OpenAPI spec.
 * AOB
   - Mahdi: the meshdir provider in Reva is now obsoleted by the directory service, could be dropped. Giuseppe: yes for cs3 Reva, whereas in oCIS it is likely used in production. Could be proposed, anyway this was not part of OCM.
