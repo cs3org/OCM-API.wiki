@@ -16,6 +16,8 @@
 
 ### Discussion
 
+* sharedSecret renaming
+  - Micke doesn't mind too much, rename to refreshToken if others think it is a good idea. Rough consensus is more important that the name of the key, so we can move on with Nextcloud implementation.
 
 ## Date: 2025-11-18 11:00 CET
 
