@@ -8,7 +8,8 @@ This page summarizes the current understanding of different aspects of the OCM s
 | Notifications of changes to shares               | Production | Implemented by Nextcloud and oCIS, interoperability to be validated  |
 | Sharing of Telcos via `talk`                     | Production | Implemented by Nextcloud only                                        |
 | Sharing of Files via `webapp`                    | Prototype  | Demonstrated by CERNBox only                                         |
-| Sharing of Files/Folders via `datatx`            | Concept    | Partially demonstrated as part of the ScienceMesh project in 2022    |
+| Sharing of Files/Folders for `datatx` access     | Concept    | Partially demonstrated as part of the ScienceMesh project in 2022    |
+| Sharing of Files/Folders via `ssh`               | Concept    | Prototype being developed                                            |
 | Enforce `criteria` in a share                    | Concept    | No implementations available                                         | 
 | Enforce `must-use-mfa` requirement               | Prototype  | Partial development in Nextcloud                                     |
 | Enforce `must-exchange-token` requirement        | Dev        | Being developed in Nextcloud                                         |
@@ -16,7 +17,6 @@ This page summarizes the current understanding of different aspects of the OCM s
 | Sharing of Maps via custom GIS-specific protocol | Dev        | Being developed in connection with Open Geospatial Consortium (OGC)  |
 | [Requesting to share](https://github.com/cs3org/OCM-API/pull/194) | Early concept | -                                                |
 | [Publishing of datasets](https://github.com/cs3org/OCM-API/pull/196) | Early concept | -                                             |
-| [Journaling / listing shares](https://github.com/cs3org/OCM-API/discussions/219) | Early concept | Spec to be written                |
 | DNS-based discovery via TXT records [Issue](https://github.com/cs3org/OCM-API/issues/141) | Prototype | Was in the spec, no impl.    |
-| Sharing of Files/Folders via `scp` [Issue](https://github.com/cs3org/OCM-API/issues/277) | Concept | Needs formalization             |
+| [Journaling / listing shares](https://github.com/cs3org/OCM-API/discussions/219) | Early concept | Spec to be written                |
 | Sharing to groups or federations [Issue](https://github.com/cs3org/OCM-API/issues/270) | Early concept | Discussions ongoing         |
