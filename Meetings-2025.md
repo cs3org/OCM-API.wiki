@@ -1,3 +1,14 @@
+## Date: 2025-12-18 11:00 CET
+
+### Agenda
+* STA work status update and Milestones to be claimed
+* Spec work
+  - Shall we align the datatracker with the merged stuff?
+  - https://github.com/cs3org/OCM-API/pull/297 is in good shape for review
+* Report from SIG-CISS meeting and upcoming events
+* Next meetings and AOB
+
+
 ## Date: 2025-12-02 11:00 CET
 
 ### Agenda
