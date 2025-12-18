@@ -20,7 +20,8 @@
 ### Minutes
 * Intro by Giuseppe
   * Next meeting: 13/01/2026 at 11:00 CET
-  * Summary of discussions at Bologna: how to manage sharing to distributed groups
+  * Summary of discussions at Bologna's SIG-CISS meeting (presentation linked from the history page)
+    * How to model sharing to distributed groups/federations, introducing a concept of responsibility/liability: sites are responsible for their members of a distributed group, no need to rely on a central LDAP-like infrastructure and update it, which doesn't scale.
   * Next CS3 workshop in Oslo, call for abstracts is open. Clashes with IETF 125, Thibault and Micke would go there.
 * [Micke joined] Review of STA work
   * Enrique demonstrates the refresh token flow. Discussion about how to fulfill the requirement
