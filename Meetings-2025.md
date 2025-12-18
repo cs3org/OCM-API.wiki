@@ -8,6 +8,28 @@
 * Report from SIG-CISS meeting and upcoming events
 * Next meetings and AOB
 
+### Present
+* [Giuseppe Lo Presti](https://github.com/glpatcern)
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
+* [Rasmus Welander](https://github.com/rawe0)
+* [Enrique P. Arnaud](https://github.com/enriquepablo)
+* [Klaas Freitag](https://github.com/dragotin)
+* [Thibault Meunier](https://github.com/thibmeu)
+* [Micke Nordin](https://github.com/mickenordin)
+
+### Minutes
+* Intro by Giuseppe
+  * Next meeting: 13/01/2026 at 11:00 CET
+  * Summary of discussions at Bologna: how to manage sharing to distributed groups
+  * Next CS3 workshop in Oslo, call for abstracts is open. Clashes with IETF 125, Thibault and Micke would go there.
+* [Micke joined] Review of STA work
+  * Enrique demonstrates the refresh token flow. Discussion about how to fulfill the requirement
+  * Q: what do we need to produce in order to claim the Milestones? Mahdi: guidelines now in the OCM-STA repo
+  * Mahdi demonstrates his milestones and the extensions of the test suite
+* Datatracker updates
+  * Thibault: for a new version it's good to send a changelog to the mailing list, and add it as a section to the Draft itself, as it will eventually be removed in the last call before becoming an RFC. The cadence is relatively arbitrary, we should avoid too many small changes as well as too large changes. The changelog can be a digest of the PRs.
+  * Giuseppe: will review and merge https://github.com/cs3org/OCM-API/pull/297 early in January, and then we could publish to the datatracker what we have so far (including ssh/sftp), with possibly another round in preparation to IETF 125 and CS3 2025.
+
 
 ## Date: 2025-12-02 11:00 CET
 
