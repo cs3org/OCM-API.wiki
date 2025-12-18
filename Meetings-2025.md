@@ -14,6 +14,7 @@
 * [Rasmus Welander](https://github.com/rawe0)
 * [Enrique P. Arnaud](https://github.com/enriquepablo)
 * [Klaas Freitag](https://github.com/dragotin)
+* [Michael Barz](https://github.com/micbar)
 * [Thibault Meunier](https://github.com/thibmeu)
 * [Micke Nordin](https://github.com/mickenordin)
 
