@@ -26,6 +26,12 @@
   * Next CS3 workshop in Oslo, call for abstracts is open. Clashes with IETF 125, Thibault and Micke would go there.
 * [Micke joined] Review of STA work
   * Enrique demonstrates the refresh token flow. Discussion about how to fulfill the requirement
+  * Discussion on how to spec the use of the token exchange flow yet remaining backwards compatible to remote systems that do not offer this capability
+    * The Sender should always inspect the Receiver's discovery endpoint, and offer a share using the new format `{"name": "multi", "webdav": {...}}` including a `must-exchange-token` requirement if it finds the `exchange-token` capability, or fall back to the old format if not.
+    * Giuseppe: for the fallback to work, it's actually better to keep the name of the key in the share payload as it is today, `sharedSecret`, but it was voted to rename it...
+    * Micke: there must have been a misunderstanding, I assumed the rename applied to the token endpoint, not the Share Creation endpoint
+    * Giuseppe: let's reiterate on the mailing list, Matthias seemed to imply the Share Creation payload. For now, we don't change it.
+    * An implementation capable to do token exchange should accept both share formats. Giuseppe: the old format might be disabled e.g. via configuration.
   * Q: what do we need to produce in order to claim the Milestones? Mahdi: guidelines now in the OCM-STA repo
   * Mahdi demonstrates his milestones and the extensions of the test suite
 * Datatracker updates
