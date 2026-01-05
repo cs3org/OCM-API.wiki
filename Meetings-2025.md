@@ -31,7 +31,7 @@
     * Giuseppe: for the fallback to work, it's actually better to keep the name of the key in the share payload as it is today, `sharedSecret`, but it was voted to rename it...
     * Micke: there must have been a misunderstanding, I assumed the rename applied to the token endpoint, not the Share Creation endpoint
     * Giuseppe: let's reiterate on the mailing list, Matthias seemed to imply the Share Creation payload. For now, we don't change it.
-    * An implementation capable to do token exchange should accept both share formats. Giuseppe: the old format might be disabled e.g. via configuration.
+    * An implementation capable to do token exchange should accept both share formats. This also implies that it should allow access to clients both capable and not capable of performing token exchange. Giuseppe: the old format might be disabled e.g. via configuration.
   * Q: what do we need to produce in order to claim the Milestones? Mahdi: guidelines now in the OCM-STA repo
   * Mahdi demonstrates his milestones and the extensions of the test suite
 * Datatracker updates
