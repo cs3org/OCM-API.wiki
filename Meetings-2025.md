@@ -36,7 +36,7 @@
   * Mahdi demonstrates his milestones and the extensions of the test suite
 * Datatracker updates
   * Thibault: for a new version it's good to send a changelog to the mailing list, and add it as a section to the Draft itself. It will eventually be removed during the last call before becoming an RFC. The cadence is relatively arbitrary, we should avoid too many small changes as well as too large changes. The changelog can be a digest of the PRs.
-  * Giuseppe: will review and merge https://github.com/cs3org/OCM-API/pull/297 early in January, and then we could publish to the datatracker what we have so far (including ssh/sftp), with possibly another round in preparation to IETF 125 and CS3 2025.
+  * Giuseppe: will review and merge https://github.com/cs3org/OCM-API/pull/297 early in January, and then we could publish to the datatracker what we have so far (including ssh/sftp), with possibly another round in preparation to IETF 125 and CS3 2026.
 
 
 ## Date: 2025-12-02 11:00 CET
