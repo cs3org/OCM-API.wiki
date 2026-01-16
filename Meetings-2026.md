@@ -3,7 +3,7 @@
 ### Agenda
 * STA work status update
 * Spec work
-  - Proposal: create a changelog with all modifications so far and tag 1.3 + submit to datatracker
+  - Proposal: create a changelog with all modifications so far and tag 1.3 + submit to datatracker. See https://github.com/cs3org/OCM-STA/issues/25
 * CS3 workshop
 * AOB
 
