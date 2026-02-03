@@ -7,6 +7,7 @@
 * CS3 workshop
   - Eventually we are going to have an OCM Campfire for the technology foundation, and an Interoperability and Federations session for the "consumers" of OCM.
 * AOB
+  - [EC call for feedback about Open Source](https://digital-strategy.ec.europa.eu/en/news/commission-opens-call-evidence-open-source-digital-ecosystems), ends today
 
 ### Present
 * [Giuseppe Lo Presti](https://github.com/glpatcern)
