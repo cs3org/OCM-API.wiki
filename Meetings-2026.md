@@ -15,11 +15,26 @@
 * [Micke Nordin](https://github.com/mickenordin)
 * [Yul Bahat](https://github.com/yulbahat)
 * [Julian Koberg](https://github.com/kobergj)
-* [Antoon Prins](https://github.com/redblom)
+* [Rasmus Welander](https://github.com/rawe0)
+* [Michael Barz](https://github.com/micbar)
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
 
 ### Minutes
 * STA work
   * Enrique [offline]: progress on fixing https://github.com/nextcloud/server/pull/57234 but some errors are due to recent changes from upstream (the PR is against master).
+  * STA reached out about publicity, we should do something about this.
+  * FileSender has sent a proposal to implement OCM with funding from STA
+  * CernBox will merge tests soon, ownCloud and OpenCloud has not received PR:s yet.
+
+* Spec work
+  * 1.3 is out, but formatting of ASCII art is broken, we need help with this. Giuseppe will send an email to the mailing list to see if someone can assist.
+  * Request to share and discovery - is this something we want? Big Tech have this functionality, were you get knowledge about a resource, and can request access. From ownCloud side OCM is seen as complicated and mostly useful for scientific usecase, so adding features is ok even if only useful for research.
+
+* CS3 Workshop
+  * The schedule will be cramped, but we will have two sessions, one for consumers and one for in-depth technical details. All vendors invited to describe their commitment to OCM, and willingness to come to Vienna IETF meeting.
+
+* AOB
+  * EC call for feedback on Open Source. We will discuss in matrix if and how to respond as a community.
 
 ## Date: 2026-01-20 11:00 CET
 
