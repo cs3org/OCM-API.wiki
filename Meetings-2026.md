@@ -1,3 +1,25 @@
+## Date: 2026-02-03 11:00 CET
+
+### Agenda
+* [STA work](https://github.com/orgs/cs3org/projects/3) status update
+* Spec work
+  - v1.3 is out. Tried to fix the formatting but failed -> need to involve the WG chairs.
+* CS3 workshop
+  - Eventually we are going to have an OCM Campfire for the technology foundation, and an Interoperability and Federations session for the "consumers" of OCM.
+* AOB
+
+### Present
+* [Giuseppe Lo Presti](https://github.com/glpatcern)
+* [Enrique P. Arnaud](https://github.com/enriquepablo) [offline report]
+* [Micke Nordin](https://github.com/mickenordin)
+* [Yul Bahat](https://github.com/yulbahat)
+* [Julian Koberg](https://github.com/kobergj)
+* [Antoon Prins](https://github.com/redblom)
+
+### Minutes
+* STA work
+  * Enrique [offline]: progress on fixing https://github.com/nextcloud/server/pull/57234 but some errors are due to recent changes from upstream (the PR is against master).
+
 ## Date: 2026-01-20 11:00 CET
 
 ### Agenda
