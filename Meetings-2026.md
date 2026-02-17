@@ -1,3 +1,53 @@
+## Date: 2026-02-17 11:00 CET
+
+### Agenda
+* [STA work](https://github.com/orgs/cs3org/projects/3) status update
+* Spec work
+* CS3 workshop
+* AOB
+
+
+### Present
+* [Giuseppe Lo Presti](https://github.com/glpatcern)
+* [Enrique P. Arnaud](https://github.com/enriquepablo)
+* [Micke Nordin](https://github.com/mickenordin)
+* [Julian Koberg](https://github.com/kobergj)
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
+* Roman Perekhod
+
+### Minutes
+#### STA
+Enrique is waiting on Nextcloud. Reused some database fields, needs to discuss with maintainers. Next part of Nextcloud work starts after March, it is regarding application sharing.
+
+Mahdi has been speed running the work this month, and has submitted a report PR to OCM-STA and has started to work on code flow in reva.
+
+Giuseppe will send an email to STA to request an extension in case Mahdi needs some more time due to recent internet issues.
+
+#### Spec Work
+If a request is signed and the signature validation fails, for example during token exchange, what should the error be? We should review errors for the case when one part succeeds and another part fails.
+
+It is up to vendors to decide how to handle for example Cavage style signature, no signatures etc, spec only allow the RFC style signatures.
+
+Tooling for the ASCII art is not really sorted out, worst case we remove it. Micke will take a look.
+
+Groups over OCM is something we should work on. Could be based on MLS with OCM specific messaging for welcome messages etc.
+
+Is ownCloud interested in doing a security review of OCM as a protocol? CERN security expert is also interested in doing this, so two independent security reviews would be great.
+
+#### CS3 workshop
+Giuseppe will send a request to all vendors for a statement of support.
+
+Mahdi is working on the slides, but may not be able to come to Oslo due to unrest.
+
+David is coming from ownCloud, and maybe Julian will make it too.
+
+#### AOB
+Several EOSC projects (Future and Connect) have been approved, and both CERN and SUNET is funded to build up federations using OCM.
+
+We have good hope for STA funding for FileSender. OneData is also thinking about implementing OCM.
+
+Next meeting is moved to 10:th of March.
+
 ## Date: 2026-02-03 11:00 CET
 
 ### Agenda
