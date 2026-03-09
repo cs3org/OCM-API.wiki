@@ -1,3 +1,16 @@
+## Date: 2026-03-10 11:00 CET
+
+### Agenda
+* [STA work](https://github.com/orgs/cs3org/projects/3) status update
+  * M5 can be claimed, but Mahdi is unable to proceed given the worsening situation in his place. Can this be done on his behalf?
+* Spec work
+  * https://github.com/cs3org/OCM-API/pull/344 is ready for review, can we merge before CS3?
+* CS3 workshop
+* AOB
+
+
+
+
 ## Date: 2026-02-17 11:00 CET
 
 ### Agenda
