@@ -7,7 +7,7 @@
   * https://github.com/cs3org/OCM-API/pull/344 is ready for review, can we merge before CS3?
 * CS3 workshop
 * AOB
-
+  * Meeting next week is canceled, then back to usual pace with March 31st, 2026, at 11:00
 
 
 
