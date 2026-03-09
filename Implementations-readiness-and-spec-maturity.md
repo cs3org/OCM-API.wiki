@@ -13,8 +13,8 @@ This page summarizes the current understanding of different aspects of the OCM s
 | Enforce `criteria` in a share                    | Concept    | No implementations available                                         | 
 | Enforce `must-use-mfa` requirement               | Prototype  | Partial development in Nextcloud                                     |
 | Enforce `must-exchange-token` requirement        | Dev        | Being developed in Nextcloud                                         |
-| Sharing of RO-Crates                             | Dev        | Being developed in CERNBox for EOSC                                  |
-| Sharing of Maps via custom GIS-specific protocol | Dev        | Being developed in connection with Open Geospatial Consortium (OGC)  |
+| Sharing of RO-Crates                             | Prototype  | Being developed in CERNBox for EOSC                                  |
+| Sharing of Maps via custom GIS-specific protocol | Prototype  | Being developed in connection with Open Geospatial Consortium (OGC)  |
 | [Requesting to share](https://github.com/cs3org/OCM-API/pull/194) | Early concept | -                                                |
 | [Publishing of datasets](https://github.com/cs3org/OCM-API/pull/196) | Early concept | -                                             |
 | DNS-based discovery via TXT records [Issue](https://github.com/cs3org/OCM-API/issues/141) | Prototype | Was in the spec, no impl.    |
