@@ -12,7 +12,7 @@ This page summarizes the current understanding of different aspects of the OCM s
 | Sharing of Files/Folders via `ssh`               | Concept    | Prototype being developed                                            |
 | Enforce `criteria` in a share                    | Concept    | No implementations available                                         | 
 | Enforce `must-use-mfa` requirement               | Prototype  | Partial development in Nextcloud                                     |
-| Enforce `must-exchange-token` requirement        | Dev        | Being developed in Nextcloud                                         |
+| Enforce `must-exchange-token` requirement        | Prototype  | Developed being finalized in Nextcloud                               |
 | Sharing of RO-Crates                             | Prototype  | Being developed in CERNBox for EOSC                                  |
 | Sharing of Maps via custom GIS-specific protocol | Prototype  | Being developed in connection with Open Geospatial Consortium (OGC)  |
 | [Requesting to share](https://github.com/cs3org/OCM-API/pull/194) | Early concept | -                                                |
