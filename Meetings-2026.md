@@ -24,8 +24,8 @@
 ### Minutes
 
 #### STA
-* Mahdi's work finished, invoicing potentially to be handled by Michel. 
-* Enrique working on finalizing the work, testing on his side before moving forward with PR.
+* Mahdi's work finished, Giuseppe to send an email to PonderSource for the invoicing [done after the meeting]. 
+* Enrique working on finalizing the database part, testing on his side before moving forward with PR.
 
 #### Spec work
 * New PR regarding the /.well-known/ endpoint in the OpenAPI spec, to be merged and published before CS3.
@@ -37,7 +37,6 @@
 * OneData looking into implementing OCM since they are a part of the EOSC projects. 
 * Presentation by Mahdi on the test suite (unfortunately to be cancelled because of the current situation)
 * Rasmus to present about how OCM is used in EOSC Data Commons projects. 
-
 
 #### AOB
 
