@@ -9,6 +9,19 @@
 * AOB
   * Meeting next week is canceled, then back to usual pace with March 31st, 2026, at 11:00
 
+### Present
+* [Giuseppe Lo Presti](https://github.com/glpatcern)
+* [Enrique P. Arnaud](https://github.com/enriquepablo)
+* [Julian Koberg](https://github.com/kobergj)
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
+* [Rasmus Welander](https://github.com/rawe0)
+* Roman Perekhod
+* Matthias
+* Klaas Freitag
+* Richard Freitag
+
+
+## Minutes
 
 
 ## Date: 2026-02-17 11:00 CET
