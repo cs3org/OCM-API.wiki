@@ -5,7 +5,7 @@
   * M5 can be claimed, but Mahdi is unable to proceed given the worsening situation in his place. Can this be done on his behalf?
 * Spec work
   * https://github.com/cs3org/OCM-API/pull/344 is ready for review, can we merge before CS3?
-* CS3 workshop
+* CS3 workshop / IETF Meeting / ISGC Symposium
 * AOB
   * Meeting next week is canceled, then back to usual pace with March 31st, 2026, at 11:00
 
@@ -32,10 +32,12 @@
 
 #### CS3 Workshop (17th-19th of March)
 
-* Giuseppe to present OCM, one slide with all the vendors. 
-* Seafile to implement once the RFC is finalized.
-* OneData looking into implementing OCM since they are a part of the EOSC projects. 
-* Presentation by Mahdi on the test suite (unfortunately to be cancelled because of the current situation)
+* Richard to present at ISGC in Taipei.
+* Micke to attend IETF 125 in Shenzhen.
+* Giuseppe to present OCM, with a panel and one slide with all the vendors.
+  * Seafile to implement once the RFC is finalized.
+  * OneData looking into implementing OCM since they are a part of the EOSC projects. 
+  * Presentation by Mahdi on the test suite unfortunately to be cancelled because of the current situation
 * Rasmus to present about how OCM is used in EOSC Data Commons projects. 
 
 #### AOB
