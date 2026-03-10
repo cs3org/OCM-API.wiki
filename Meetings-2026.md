@@ -30,7 +30,7 @@
 #### Spec work
 * New PR regarding the /.well-known/ endpoint in the OpenAPI spec, to be merged and published before CS3.
 
-#### CS3 Workshop (17th-19th of March)
+#### CS3 Workshop (17th-19th of March) et al.
 
 * Richard to present at ISGC in Taipei.
 * Micke to attend IETF 125 in Shenzhen.
