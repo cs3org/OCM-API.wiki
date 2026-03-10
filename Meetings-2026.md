@@ -33,7 +33,8 @@
 #### CS3 Workshop (17th-19th of March)
 
 * Giuseppe to present OCM, one slide with all the vendors. 
-* Seafile to implement once the RFC is finalized, OneData to join the effort.
+* Seafile to implement once the RFC is finalized.
+* OneData looking into implementing OCM since they are a part of the EOSC projects. 
 * Presentation by Mahdi on the test suite (unfortunately to be cancelled because of the current situation)
 * Rasmus to present about how OCM is used in EOSC Data Commons projects. 
 
