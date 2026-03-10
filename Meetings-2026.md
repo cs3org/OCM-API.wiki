@@ -21,7 +21,29 @@
 * Richard Freitag
 
 
-## Minutes
+### Minutes
+
+#### STA
+* Mahdi's work finished, invoicing potentially to be handled by Michel. 
+* Enrique working on finalizing the work, testing on his side before moving forward with PR.
+
+#### Spec work
+* New PR regarding the /.well-known/ endpoint in the OpenAPI spec, to be merged and published before CS3.
+
+#### CS3 Workshop (17th-19th of March)
+
+* Giuseppe to present OCM, one slide with all the vendors. 
+* Seafile to implement once the RFC is finalized, OneData to join the effort.
+* Presentation by Mahdi on the test suite (unfortunately to be cancelled because of the current situation)
+* Rasmus to present about how OCM is used in EOSC Data Commons projects. 
+
+
+#### AOB
+
+* Meeting cancelled next week due to CS3 Workshop
+* Next meeting in three weeks 31st of March (original bi-weekly meeting schedule resumed)
+* Summaries of IETF, Taipei, and CS3 by Micke, Richard, and Giuseppe.
+* Pull request by Mahdi in OpenCloud finally merged. 
 
 
 ## Date: 2026-02-17 11:00 CET
