@@ -40,7 +40,7 @@
 
 #### AOB
 
-* Meeting cancelled next week due to CS3 Workshop
+* Meeting cancelled next week due to CS3 Workshop and IETF Meeting
 * Next meeting in three weeks 31st of March (original bi-weekly meeting schedule resumed)
 * Summaries of IETF, Taipei, and CS3 by Micke, Richard, and Giuseppe.
 * Pull request by Mahdi in OpenCloud finally merged. 
