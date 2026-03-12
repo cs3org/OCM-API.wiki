@@ -13,13 +13,11 @@
 * [Giuseppe Lo Presti](https://github.com/glpatcern)
 * [Enrique P. Arnaud](https://github.com/enriquepablo)
 * [Julian Koberg](https://github.com/kobergj)
-* [Mahdi Baghbani](https://github.com/MahdiBaghbani)
 * [Rasmus Welander](https://github.com/rawe0)
 * Roman Perekhod
-* Matthias
+* Matthias Kraus
 * Klaas Freitag
 * Richard Freitag
-
 
 ### Minutes
 
