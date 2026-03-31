@@ -2,20 +2,37 @@
 
 ### Agenda
 * [STA work](https://github.com/orgs/cs3org/projects/3) status update
-  * M6 was claimed by Mahdi
+  * M6 was claimed by Mahdi, can be easily integrated in ownCLoud and OpenCloud, not only CERNBox reva.
+  * Mahdi is working on integrating this into Enriques work on Nextcloud, hopefully finalized next week.
 * Spec work - PR:s
   * [Clarify code flow sender and receiver semantics](https://github.com/cs3org/OCM-API/pull/354) <- Cleanup/clarification
+    * This is not controversial in anyway and can be merged. token-exchange vs exchange-token, should we use must-exchange-token as criteria instead? This would align with mfa.
   * [Journaling](https://github.com/cs3org/OCM-API/pull/353) <- New feature
+    * To be decided in the next IETF interim meeting, come there and discuss.
   * [ResourceDiscovery](https://github.com/cs3org/OCM-API/pull/196) <- New feature
+    * Incorporates FAIR principles that are also machine actionable, also provide an alternative to dataspaces. To be decided in the next IETF interim meeting, come there and discuss.
   * [RequestShare](https://github.com/cs3org/OCM-API/pull/194) <- New feature
+    * To be decided in the next IETF interim meeting, come there and discuss. Spamming could be an issue here.
 * Spec work - ISSUES:s
   * [WebApp](https://github.com/cs3org/OCM-API/issues/351) - Micke
-  * [Notifications](https://github.com/cs3org/OCM-API/issues/350) - Mahdi
+    * Micke has a similiar report as Mahdi, will send a pr for this.
+  * [Notifications](https://github.com/cs3org/OCM-API/issues/350) - [Mahdi](https://github.com/cs3org/OCM-API/commit/1722f0fcfc910f7101ee33cb0a45c12f45821754)
   * [Federation Sharing](https://github.com/cs3org/OCM-API/issues/270)
+    * Maybe leave this quite open in the core specification, and leave the possibility to do MLS over OCM in a future I-D, possibly needs a recharter of the working group.
 * CS3 workshop / IETF Meeting / ISGC Symposium debrief
-* AOB
+  * Digital Sovereignty was a big topic in CS3. Richard met [Barend Mons](https://scholar.google.com/citations?user=KzMiMF4AAAAJ&hl=en) who expressed interest in OCM. We should invite him to discuss resource discovery. Micke held a Hot-Rfc talk at IETF 125, we should also keep an eye on canonical jscontact uri, which could be interesting for invitations in OCM.
+* Security review
+  * ownCloud has offered to do this. We should probably also as CERN security team that has offered also, so maybe do both.
 
-
+### Present
+* [Giuseppe Lo Presti](https://github.com/glpatcern)
+* [Enrique P. Arnaud](https://github.com/enriquepablo)
+* [Micke Nordin](https://github.com/mickenordin)
+* [Julian Koberg](https://github.com/kobergj)
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani) - Offline, but report via PR
+* [Rasmus Welander](https://github.com/rawe0)
+* Roman Perekhod
+* Richard Freitag
 
 ## Date: 2026-03-10 11:00 CET
 
