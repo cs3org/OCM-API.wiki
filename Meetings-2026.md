@@ -3,11 +3,14 @@
 ### Agenda
 * [STA work](https://github.com/orgs/cs3org/projects/3) status update
   * M6 was claimed by Mahdi
-* Spec work
+* Spec work - PR:s
   * [Clarify code flow sender and receiver semantics](https://github.com/cs3org/OCM-API/pull/354) <- Cleanup/clarification
   * [Journaling](https://github.com/cs3org/OCM-API/pull/353) <- New feature
   * [ResourceDiscovery](https://github.com/cs3org/OCM-API/pull/196) <- New feature
   * [RequestShare](https://github.com/cs3org/OCM-API/pull/194) <- New feature
+* Spec work - ISSUES:s
+  * [WebApp](https://github.com/cs3org/OCM-API/issues/351) - Micke
+  * [Notifications](https://github.com/cs3org/OCM-API/issues/350) - Mahdi
 * CS3 workshop / IETF Meeting / ISGC Symposium debrief
 * AOB
 
