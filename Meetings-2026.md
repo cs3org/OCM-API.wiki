@@ -26,12 +26,10 @@
 * OCM hexagon stickers were printed along with CS3 stickers. We should give the current logo to IETF protocol badge designers and see what the come up with.
 ### Present
 * [Giuseppe Lo Presti](https://github.com/glpatcern)
-* [Enrique P. Arnaud](https://github.com/enriquepablo)
 * [Micke Nordin](https://github.com/mickenordin)
 * [Julian Koberg](https://github.com/kobergj)
 * [Mahdi Baghbani](https://github.com/MahdiBaghbani) - Offline, but report via PR
 * [Rasmus Welander](https://github.com/rawe0)
-* Roman Perekhod
 * Richard Freitag
 
 ## Date: 2026-03-10 11:00 CET
