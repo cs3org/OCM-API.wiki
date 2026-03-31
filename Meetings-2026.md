@@ -23,7 +23,7 @@
   * Digital Sovereignty was a big topic in CS3. Richard met [Barend Mons](https://scholar.google.com/citations?user=KzMiMF4AAAAJ&hl=en) who expressed interest in OCM. We should invite him to discuss resource discovery. Micke held a Hot-Rfc talk at IETF 125, we should also keep an eye on canonical jscontact uri, which could be interesting for invitations in OCM.
 * Security review
   * ownCloud has offered to do this. We should probably also as CERN security team that has offered also, so maybe do both.
-
+* OCM hexagon stickers were printed along with CS3 stickers. We should give the current logo to IETF protocol badge designers and see what the come up with.
 ### Present
 * [Giuseppe Lo Presti](https://github.com/glpatcern)
 * [Enrique P. Arnaud](https://github.com/enriquepablo)
