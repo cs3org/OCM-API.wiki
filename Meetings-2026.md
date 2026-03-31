@@ -1,3 +1,14 @@
+## Date: 2026-03-31 11:00 CEST
+
+### Agenda
+* [STA work](https://github.com/orgs/cs3org/projects/3) status update
+  * M6 was claimed by Mahdi
+* Spec work
+* CS3 workshop / IETF Meeting / ISGC Symposium debrief
+* AOB
+
+
+
 ## Date: 2026-03-10 11:00 CET
 
 ### Agenda
