@@ -11,6 +11,7 @@
 * Spec work - ISSUES:s
   * [WebApp](https://github.com/cs3org/OCM-API/issues/351) - Micke
   * [Notifications](https://github.com/cs3org/OCM-API/issues/350) - Mahdi
+  * [Federation Sharing](https://github.com/cs3org/OCM-API/issues/270)
 * CS3 workshop / IETF Meeting / ISGC Symposium debrief
 * AOB
 
