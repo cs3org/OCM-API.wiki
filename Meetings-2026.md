@@ -1,3 +1,28 @@
+## Date: 2026-04-14 11:00 CEST
+
+### Agenda
+* [STA work](https://github.com/orgs/cs3org/projects/3) status update
+* Spec work 
+* Spec work - ISSUES:s
+  * [WebApp](https://github.com/cs3org/OCM-API/issues/351) - Micke
+    * Micke has a similiar report as Mahdi, will send a pr for this.
+  * [Notifications](https://github.com/cs3org/OCM-API/issues/350) - [Mahdi](https://github.com/cs3org/OCM-API/commit/1722f0fcfc910f7101ee33cb0a45c12f45821754)
+  * [Federation Sharing](https://github.com/cs3org/OCM-API/issues/270)
+    * Maybe leave this quite open in the core specification, and leave the possibility to do MLS over OCM in a future I-D, possibly needs a recharter of the working group.
+* CS3 workshop / IETF Meeting / ISGC Symposium debrief
+  * Digital Sovereignty was a big topic in CS3. Richard met [Barend Mons](https://scholar.google.com/citations?user=KzMiMF4AAAAJ&hl=en) who expressed interest in OCM. We should invite him to discuss resource discovery. Micke held a Hot-Rfc talk at IETF 125, we should also keep an eye on canonical jscontact uri, which could be interesting for invitations in OCM.
+* Security review
+  * ownCloud has offered to do this. We should probably also as CERN security team that has offered also, so maybe do both.
+* OCM hexagon stickers were printed along with CS3 stickers. We should give the current logo to IETF protocol badge designers and see what the come up with.
+### Present
+* [Giuseppe Lo Presti](https://github.com/glpatcern)
+* [Micke Nordin](https://github.com/mickenordin)
+* [Julian Koberg](https://github.com/kobergj)
+* [Mahdi Baghbani](https://github.com/MahdiBaghbani) - Offline, but report via PR
+* [Rasmus Welander](https://github.com/rawe0)
+* Richard Freitag
+
+
 ## Date: 2026-03-31 11:00 CEST
 
 ### Agenda
