@@ -1,3 +1,10 @@
+## Date: 2026-04-28 11:00 CEST
+
+### Agenda
+* [STA work](https://github.com/orgs/cs3org/projects/3) status update
+* Spec work and IETF interim meeting
+* AOB
+
 ## Date: 2026-04-14 11:00 CEST
 
 ### Agenda
@@ -14,6 +21,7 @@
 * Security review
   * ownCloud has offered to do this. We should probably also as CERN security team that has offered also, so maybe do both.
 * OCM hexagon stickers were printed along with CS3 stickers. We should give the current logo to IETF protocol badge designers and see what the come up with.
+
 ### Present
 * [Giuseppe Lo Presti](https://github.com/glpatcern)
 * [Micke Nordin](https://github.com/mickenordin)
