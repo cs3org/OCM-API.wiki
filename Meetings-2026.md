@@ -5,22 +5,96 @@
 * Spec work and IETF interim meeting
 * AOB
 
+### Present
+- Julian Koberg
+- Micke Nordin
+- Richard Freitag
+- Enrique P. Arnaud
+- Giuseppe Lo Presti
+
+### Minutes
+* STA work:
+  - Enrique and Micke reported that the exchange-token PR is eventually passing all tests. Micke contacted Nextcloud for review and final merge.
+  - Webapp is due to start next week, Giuseppe will circulate his proposal for the spec as soon as possible
+* IETF Interim
+  - The other relevant topic was Notifications: Giuseppe will circulate the proposal to evolve the spec, current implementations in Nextcloud and oCIS are incompatible (and both have issues). Julian available to commit resources to adapt oCIS.
+* MLS over OCM proposal, Micke
+  - In a nutshell, the proposal is to use OCM Notifications to encapsulate the MLS protocol for groups
+  - Member removal: we may need to re-encrypt the shared data. Q: Can we revoke the key somehow?
+    - Access control is delegated to "servers honestly discarding superseded keys", not on cryptography
+  - Agreed to discuss this over the mailing list, and/or in a follow-up meeting
+
 ## Date: 2026-04-14 11:00 CEST
 
-### Agenda
-* [STA work](https://github.com/orgs/cs3org/projects/3) status update
-* Spec work 
-* Spec work - ISSUES:s
-  * [WebApp](https://github.com/cs3org/OCM-API/issues/351) - Micke
-    * Micke has a similiar report as Mahdi, will send a pr for this.
-  * [Notifications](https://github.com/cs3org/OCM-API/issues/350) - [Mahdi](https://github.com/cs3org/OCM-API/commit/1722f0fcfc910f7101ee33cb0a45c12f45821754)
-  * [Federation Sharing](https://github.com/cs3org/OCM-API/issues/270)
-    * Maybe leave this quite open in the core specification, and leave the possibility to do MLS over OCM in a future I-D, possibly needs a recharter of the working group.
-* CS3 workshop / IETF Meeting / ISGC Symposium debrief
-  * Digital Sovereignty was a big topic in CS3. Richard met [Barend Mons](https://scholar.google.com/citations?user=KzMiMF4AAAAJ&hl=en) who expressed interest in OCM. We should invite him to discuss resource discovery. Micke held a Hot-Rfc talk at IETF 125, we should also keep an eye on canonical jscontact uri, which could be interesting for invitations in OCM.
-* Security review
-  * ownCloud has offered to do this. We should probably also as CERN security team that has offered also, so maybe do both.
-* OCM hexagon stickers were printed along with CS3 stickers. We should give the current logo to IETF protocol badge designers and see what the come up with.
+### Present
+- Julian Koberg
+- Yul Bahat
+- Micke Nordin
+- Richard Freitag
+
+### Minutes
+**Presentations by Micke Nordin**
+Micke presented 6 topics during the meeting, as preparation for the IETF Interim Session:
+a. Architecture Discussion for Webapps
+  - Webapp to present a resource alongside the resource itself
+  - Example: Jupyter Notebook over OCM
+  - Resources shared via WebDAV
+  - Webapp sharing options: Inside an iframe with correct CSP/CSRF headers, Open in a new window
+  - Credentials passed outside the URL using POST with form-encoded parameters
+b. Journaling
+  -  Discussed journaling features and their implementation
+c. Request for Share
+  - Addressed the process and requirements for resource sharing
+d. Advertisement of Resources
+  - Explored methods to advertise resources effectively
+e. Federated Group Management
+  - Proposed as a separate internet draft
+  - Utilizes MLS (Message Layer Security):
+    - Reuse MLS to maintain group state between epochs
+    - All members of a federated group can derive a common group key
+    - Enables encrypted private messages
+    - Introduces an encrypted share type: Wrapped encrypted key to access resources (e.g., WebDAV)
+f. Notifications
+  - Standardized notifications:
+    - Currently, only Nextcloud has good implementations
+    - Kiteworks also provides notification endpoints
+    - Sending instance can inform receiving instance of changes
+    - Notifications are still underspecified and require further work (STA work)
+  - Next Steps: Notification work to continue after the interim meeting
+
+**Licensing**
+A question was asked about potential licensing issues in the webapp specification
+- Use of access tokens to access documents
+- Count access for users accessing resources
+- Outsourcing licensing to software vendors
+- Explicitly state licensing requirements
+
+**Security**
+- View Mode: View-only/read-only access
+- Webapps: Discussion on where the apps are running
+- Kiteworks Security Review: Security audit expected as a deliverable
+- For IETF specifications:
+  - Include security considerations
+  - Provide guidance on risks and mitigation strategies
+  - Identify potential fixes for the specification
+  - Kiteworks to deliver their report soon
+  - Specification should explicitly address:
+    - Risks that cannot be prevented
+    - Possibility of rogue admins
+  - Mitigation: Governance strategies to address risks
+
+**Action Items and Next Steps**
+- Continue work on standardized notifications after the interim meeting
+- Await Kiteworks' security review report
+- Follow up with Barend Mons for feedback
+- Address underspecified areas in notifications and licensing
+
+**References and Links**
+- [Interim Meeting Session](https://datatracker.ietf.org/meeting/interim-2026-ocm-01/session/ocm)
+- [OCM-API Meetings 2026 Wiki](https://github.com/cs3org/OCM-API/wiki/Meetings-2026)
+- [OCM-API Issue #350](https://github.com/cs3org/OCM-API/issues/350)
+
+## Date: 2026-03-31 11:00 CEST
 
 ### Present
 * [Giuseppe Lo Presti](https://github.com/glpatcern)
@@ -30,10 +104,7 @@
 * [Rasmus Welander](https://github.com/rawe0)
 * Richard Freitag
 
-
-## Date: 2026-03-31 11:00 CEST
-
-### Agenda
+### Minutes
 * [STA work](https://github.com/orgs/cs3org/projects/3) status update
   * M6 was claimed by Mahdi, can be easily integrated in ownCLoud and OpenCloud, not only CERNBox reva.
   * Mahdi is working on integrating this into Enriques work on Nextcloud, hopefully finalized next week.
@@ -57,13 +128,6 @@
 * Security review
   * ownCloud has offered to do this. We should probably also as CERN security team that has offered also, so maybe do both.
 * OCM hexagon stickers were printed along with CS3 stickers. We should give the current logo to IETF protocol badge designers and see what the come up with.
-### Present
-* [Giuseppe Lo Presti](https://github.com/glpatcern)
-* [Micke Nordin](https://github.com/mickenordin)
-* [Julian Koberg](https://github.com/kobergj)
-* [Mahdi Baghbani](https://github.com/MahdiBaghbani) - Offline, but report via PR
-* [Rasmus Welander](https://github.com/rawe0)
-* Richard Freitag
 
 ## Date: 2026-03-10 11:00 CET
 
