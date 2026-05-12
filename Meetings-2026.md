@@ -8,9 +8,29 @@
 
 ### Present
 
+- Julian Koberg
+- Micke Nordin
+- Richard Freitag
+- Enrique P. Arnaud
+- Giuseppe Lo Presti
+- Carl Schwan
+- Roman Perekhod
+- Rasmus Welander
+- Mahdi Baghbani
 
 ### Minutes
+- STA Status Update
+  - Code Flow - Some architectural changes requested, as well as some history rewrite to make it more mergable, a guided review is scheduled.
+  - http-sig - has been reviewed, and recieved one approval
+  - WebApp
+    - When token exchange and http-sig has been merged, everything we need is in place for implementing webapps in Nextcloud apps, not in the server.
+    - Cernbox will implement the post part, and probably token exchange so we can test between implementations
 
+- Spec work
+  - JWT's: prescribing these will make integration work for webapp servers much, much easier.
+  - Request for share has been merged
+- IETF 126 preparation and logistics
+  - Everyone should register, at least for remote participation, for which the IETF has a fee waiver program.
 
 ## Date: 2026-04-28 11:00 CEST
 
