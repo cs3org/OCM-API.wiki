@@ -35,7 +35,7 @@
 * MLS over OCM proposal, Micke
   - In a nutshell, the proposal is to use OCM Notifications to encapsulate the MLS protocol for groups
   - Member removal: we may need to re-encrypt the shared data. Q: Can we revoke the key somehow?
-    - Access control is delegated to "servers honestly discarding superseded keys", not on cryptography
+    - Yes. that is baked in to the protocol proposal. Optionally you can opt not to do that, Access control is then delegated to "servers honestly discarding superseded keys", not on cryptography. That option should only be taken i certain specific environments (trusted federations).
   - Agreed to discuss this over the mailing list, and/or in a follow-up meeting
 
 ## Date: 2026-04-14 11:00 CEST
