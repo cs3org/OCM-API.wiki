@@ -32,7 +32,7 @@
   - Request for share has been merged
 - IETF 126 preparation and logistics
   - Everyone should register, at least for remote participation, for which the IETF has a fee waiver program.
-  - If someone can not get enough funding from their home organization, and needs aditional help from STA funds, we need to figure out how to do it. If this applies to you, do reach out early.
+  - If someone can not get enough funding from their home organization, and needs aditional help from STA funds, we need to figure out how to do it. If this applies to you, do reach out early. The [super-early registration](https://registration.ietf.org/126) ends on June 1st.
 ## Date: 2026-04-28 11:00 CEST
 
 ### Agenda
