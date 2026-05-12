@@ -21,7 +21,7 @@
 ### Minutes
 - STA Status Update
   - M5: Code Flow - Some architectural changes requested, as well as some history rewrite to make it more mergable, a guided review is scheduled.
-  - M8" http-sig - has been reviewed, and recieved one approval
+  - M8: http-sig - has been reviewed, and recieved one approval
   - M8: WebApp
     - When token exchange and http-sig has been merged, everything we need is in place for implementing webapps in Nextcloud apps, not in the server.
     - Cernbox will implement the post part, and probably token exchange so we can test between implementations
