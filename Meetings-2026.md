@@ -7,7 +7,6 @@
 * AOB
 
 ### Present
-
 - Julian Koberg
 - Micke Nordin
 - Richard Freitag
@@ -24,15 +23,16 @@
   - M8: http-sig - has been reviewed, and recieved one approval
   - M8: WebApp
     - When token exchange and http-sig has been merged, everything we need is in place for implementing webapps in Nextcloud apps, not in the server.
-    - Cernbox will implement the post part, and probably token exchange so we can test between implementations
-  - M7: Has been finished, and needs to be invoiced before the 14:th.
-
+    - CERNBox will implement the post part, and probably token exchange so we can test between implementations
+  - M7: has been finished, and needs to be invoiced before the 14:th.
 - Spec work
-  - JWT's: prescribing these will make integration work for webapp servers much, much easier.
+  - JWT's: prescribing these will make integration work for webapp servers much, much easier. Implementations that don't plan to integrate (extewrnal) web apps may still use opaque tokens. We shall reflect this in the spec.
   - Request for share has been merged
 - IETF 126 preparation and logistics
   - Everyone should register, at least for remote participation, for which the IETF has a fee waiver program.
   - If someone can not get enough funding from their home organization, and needs aditional help from STA funds, we need to figure out how to do it. If this applies to you, do reach out early. The [super-early registration](https://registration.ietf.org/126) ends on June 1st.
+
+
 ## Date: 2026-04-28 11:00 CEST
 
 ### Agenda
