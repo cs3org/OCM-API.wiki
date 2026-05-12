@@ -26,7 +26,7 @@
     - CERNBox will implement the post part, and probably token exchange so we can test between implementations
   - M7: has been finished, and needs to be invoiced before the 14:th.
 - Spec work
-  - JWT's: prescribing these will make integration work for webapp servers much, much easier. Implementations that don't plan to integrate (extewrnal) web apps may still use opaque tokens. We shall reflect this in the spec.
+  - JWT's: prescribing these will make integration work for webapp servers much, much easier. Implementations that don't plan to integrate (external) web apps may still use opaque tokens. We shall reflect this in the spec.
   - Request for share has been merged
 - IETF 126 preparation and logistics
   - Everyone should register, at least for remote participation, for which the IETF has a fee waiver program.
