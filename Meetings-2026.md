@@ -1,3 +1,17 @@
+## Date: 2026-05-12 11:00 CEST
+
+### Agenda
+* [STA work](https://github.com/orgs/cs3org/projects/3) status update
+* Spec work
+* IETF 126 preparation and logistics
+* AOB
+
+### Present
+
+
+### Minutes
+
+
 ## Date: 2026-04-28 11:00 CEST
 
 ### Agenda
