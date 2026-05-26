@@ -1,3 +1,25 @@
+## Date: 2026-05-26 11:00 CEST
+### Agenda
+* [STA work](https://github.com/orgs/cs3org/projects/3) status update
+* Spec work
+* IETF 126 preparation and logistics
+* AOB
+
+### Present
+- Julian Koberg
+- Micke Nordin
+- Richard Freitag
+- Enrique P. Arnaud
+- Giuseppe Lo Presti
+- Rasmus Welander
+
+### Minutes
+ * STA: Micke and Enrique had a guided review with Nextcloud, and all the requested changes has been pushed to the PR.
+ * STA: Webapp app is next
+ * SPEC: WebApp spec is being finalized in spec.yaml and Micke will make a PR for the I-D text. Giuseppe presents the proposal for the receiving side of the protocol. We will add an IANA registry for resurceType and protocol, with file and folder as the resourceTypes and webdav, webapp and ssh as the protocols for the initial content.
+ * SPEC: Micke will create a separate I-D for federated groups and for OCM Intergration Protocol.
+ * IETF: Super Early Bird is ending in a couple of days, please register.
+
 ## Date: 2026-05-12 11:00 CEST
 
 ### Agenda
