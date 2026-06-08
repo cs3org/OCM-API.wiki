@@ -1,3 +1,16 @@
+## Date: 2026-06-08 11:00 CEST
+
+### Agenda
+* [STA work](https://github.com/orgs/cs3org/projects/3) status update
+* Spec work
+  * https://github.com/cs3org/OCM-API/pull/365 -> do we close?
+  * https://github.com/cs3org/OCM-API/pull/366 -> do we merge?
+  * https://github.com/cs3org/OCM-API/pull/368 -> shall we add a `requirements` to `webapp` as well?
+* IETF 126 preparation and logistics
+  * It seems it may be considered "bad practice" to have an interim meeting close to the in-person one. We could just consult with the chairs about when the in-person meeting will actually happen, duration, format, ...
+* AOB
+
+
 ## Date: 2026-05-26 11:00 CEST
 ### Agenda
 * [STA work](https://github.com/orgs/cs3org/projects/3) status update
