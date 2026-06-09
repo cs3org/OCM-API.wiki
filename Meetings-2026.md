@@ -34,9 +34,10 @@
         - Moving invitations into the Contacts app is ongoing (already in use by us)
         - Token exchange: mainly waiting on Nextcloud (busy with v34), targeting Nextcloud 35
     - **Nextcloud RemoteWebApp app**
+        - Micke has a full MVP ready for M8
     - **CERNBox**
         - Some discovery-endpoint tests to fix
-        - Persistence of new WebApp payload
+        - Persistence of new WebApp payload to be done
 - Spec work
     - Micke to create a separate draft for an OCM integration protocol (how to integrate with application servers):
         - currently: receiving server, sending server
@@ -50,6 +51,7 @@
         - Should all permissions (version history, trashbin, etc.) map to the `read`/`write` permissions we have in OCM, or be more fine-grained?
         - Giuseppe: this is pure WebDAV, though may be specific to ownCloud/Nextcloud
         - Micke: there is an RFC for versioning in WebDAV
+        - Checked offline: WebDAV "extensions for versions" is not used by any of the EFSSs out there. ownCloud/Nextcloud have their proprietary API, which makes interoperability essentially broken.
 
 
 ## Date: 2026-05-26 11:00 CEST
