@@ -28,37 +28,28 @@
 
 ### Minutes
 - [STA work](https://github.com/orgs/cs3org/projects/3) status update
-    - Nextcloud Contacts app
-	    - Email update from Anton
-		    - Review has started, work should be finished this month
-		- HTTP Signatures has been merged and will be released in Nextcloud 34 
-		- Moving invitations into the contacts app is ongoing, already used by us
-		- Token exchange
-			- Mainly waiting for Nextcloud (they're busy with Nextcloud 34), targeting Nextcloud 35
-    - Nextcloud RemoteWebApp app
-    - CERNBox
-	    - Some tests to fix related to the discovery endpoint.
-	    - Persistence of new WebApp payload. 
+    - **Nextcloud Contacts app** (email update from Anton)
+        - Review has started; work should finish this month
+        - HTTP Signatures merged, releasing in Nextcloud 34
+        - Moving invitations into the Contacts app is ongoing (already in use by us)
+        - Token exchange: mainly waiting on Nextcloud (busy with v34), targeting Nextcloud 35
+    - **Nextcloud RemoteWebApp app**
+    - **CERNBox**
+        - Some discovery-endpoint tests to fix
+        - Persistence of new WebApp payload
 - Spec work
-	- Micke to create a seperate draft for an OCM integration protocol (how to integrate with application servers)
-		- receiving server, sending server
-		- receiving server, webapp server, sending server
-	- Media types on webapp shares
-		- Discussion to be had on this offline
-	- Discussion on targets (redirect, blank, iframe)
-		- Giuseppe
-			- Does redirect and blank have to be there, are they the same thing?
-		- Micke
-			- Let's remove redirect
-	- Requirements
-		- Redundant to have it in both?
-		- To be discussed. 
-* Issue raised by Richard, no version history when using a remote system
-	* Should all permissions (version history, trashbin, ...) be mapped to `read/write` permissions we have in OCM? Or should this be more fine-grained? 
-	* Giuseppe
-		* This is pure WebDAV, however might be specific to OwnCloud/NextCloud etc...
-	* Micke
-		* There is and RFC for versioning in WebDAV
+    - Micke to create a separate draft for an OCM integration protocol (how to integrate with application servers):
+        - currently: receiving server, sending server
+        - future: receiving server, webapp server, sending server
+    - Media types on webapp shares: to be discussed offline
+    - Targets (redirect, blank, iframe):
+        - Giuseppe: do redirect and blank both need to exist? Are they the same thing?
+        - Micke: let's remove redirect
+    - Requirements: redundant to have in both? To be discussed
+- Issue raised by Richard: no version history when using a remote system
+    - Should all permissions (version history, trashbin, etc.) map to the `read`/`write` permissions we have in OCM, or be more fine-grained?
+    - Giuseppe: this is pure WebDAV, though may be specific to ownCloud/Nextcloud
+    - Micke: there is an RFC for versioning in WebDAV
 
 
 ## Date: 2026-05-26 11:00 CEST
