@@ -16,6 +16,50 @@
   * It seems it may be considered "bad practice" to have an interim meeting too close to the in-person one. We could just consult with the chairs about when the in-person meeting will actually happen, duration, format, ...
 * AOB
 
+### Present
+
+Julian Koberg
+Micke Nordin
+Richard Freitag
+Enrique P. Arnaud
+Giuseppe Lo Presti
+Rasmus Oscar Welander
+Roman Perekhod
+
+### Minutes
+- [STA work](https://github.com/orgs/cs3org/projects/3) status update
+    - Nextcloud Contacts app
+	    - Email update from Anton
+		    - Review has started, work should be finished this month
+		- HTTP Signatures has been merged and will be released in Nextcloud 34 
+		- Moving invitations into the contacts app is ongoing, already used by us
+		- Token exchange
+			- Mainly waiting for Nextcloud (they're busy with Nextcloud 34), targeting Nextcloud 35
+    - Nextcloud RemoteWebApp app
+    - CERNBox
+	    - Some tests to fix related to the discovery endpoint.
+	    - Persistence of new WebApp payload. 
+- Spec work
+	- Micke to create a seperate draft for an OCM integration protocol (how to integrate with application servers)
+		- receiving server, sending server
+		- receiving server, webapp server, sending server
+	- Media types on webapp shares
+		- Discussion to be had on this offline
+	- Discussion on targets (redirect, blank, iframe)
+		- Giuseppe
+			- Does redirect and blank have to be there, are they the same thing?
+		- Micke
+			- Let's remove redirect
+	- Requirements
+		- Redundant to have it in both?
+		- To be discussed. 
+* Issue raised by Richard, no version history when using a remote system
+	* Should all permissions (version history, trashbin, ...) be mapped to `read/write` permissions we have in OCM? Or should this be more fine-grained? 
+	* Giuseppe
+		* This is pure WebDAV, however might be specific to OwnCloud/NextCloud etc...
+	* Micke
+		* There is and RFC for versioning in WebDAV
+
 
 ## Date: 2026-05-26 11:00 CEST
 ### Agenda
