@@ -46,10 +46,10 @@
         - Giuseppe: do redirect and blank both need to exist? Are they the same thing?
         - Micke: let's remove redirect
     - Requirements: redundant to have in both? To be discussed
-- Issue raised by Richard: no version history when using a remote system
-    - Should all permissions (version history, trashbin, etc.) map to the `read`/`write` permissions we have in OCM, or be more fine-grained?
-    - Giuseppe: this is pure WebDAV, though may be specific to ownCloud/Nextcloud
-    - Micke: there is an RFC for versioning in WebDAV
+    - Issue raised by Richard: no version history when using a remote system
+        - Should all permissions (version history, trashbin, etc.) map to the `read`/`write` permissions we have in OCM, or be more fine-grained?
+        - Giuseppe: this is pure WebDAV, though may be specific to ownCloud/Nextcloud
+        - Micke: there is an RFC for versioning in WebDAV
 
 
 ## Date: 2026-05-26 11:00 CEST
