@@ -18,13 +18,13 @@
 
 ### Present
 
-Julian Koberg
-Micke Nordin
-Richard Freitag
-Enrique P. Arnaud
-Giuseppe Lo Presti
-Rasmus Oscar Welander
-Roman Perekhod
+- Julian Koberg
+- Micke Nordin
+- Richard Freitag
+- Enrique P. Arnaud
+- Giuseppe Lo Presti
+- Rasmus Oscar Welander
+- Roman Perekhod
 
 ### Minutes
 - [STA work](https://github.com/orgs/cs3org/projects/3) status update
