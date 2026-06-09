@@ -2,13 +2,18 @@
 
 ### Agenda
 * [STA work](https://github.com/orgs/cs3org/projects/3) status update
+  * Nextcloud Contacts app
+  * Nextcloud RemoteWebApp app
+  * CERNBox
 * Spec work
   * https://github.com/cs3org/OCM-API/pull/365 -> do we close?
   * https://github.com/cs3org/OCM-API/pull/366 -> do we merge?
-  * https://github.com/cs3org/OCM-API/pull/368 -> shall we add a `requirements` to `webapp` as well?
+  * https://github.com/cs3org/OCM-API/pull/368
+    * implicit or explicit requirement?
+    * which targets are relevant from a spec point of view?
   * https://github.com/cs3org/OCM-API/issues/369
 * IETF 126 preparation and logistics
-  * It seems it may be considered "bad practice" to have an interim meeting close to the in-person one. We could just consult with the chairs about when the in-person meeting will actually happen, duration, format, ...
+  * It seems it may be considered "bad practice" to have an interim meeting too close to the in-person one. We could just consult with the chairs about when the in-person meeting will actually happen, duration, format, ...
 * AOB
 
 
