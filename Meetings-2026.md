@@ -1,4 +1,4 @@
-## Date: 2026-06-08 11:00 CEST
+## Date: 2026-06-09 11:00 CEST
 
 ### Agenda
 * [STA work](https://github.com/orgs/cs3org/projects/3) status update
