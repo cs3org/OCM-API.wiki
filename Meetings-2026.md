@@ -6,7 +6,7 @@
   * Tagging OCM version 1.4 + publishing to Datatracker
 * Preparation for IETF
   * Agenda: do we want an intro about short history and where we stand?
-  * Spec format: mix of `spec.yaml`, JSON, and I-D. Where do we want to go?
+  * Spec format: mix of OpenAPI, JSON, and I-D. Where do we want to go?
   * Look into talking to M. Nottingham for the `/.well-known/ocm` endpoint?
   * Ongoing work: are we doing OK in terms of timing? What is the process of reviewing the text, once we get in all the capabilities we have in mind? [i.e. after we sort out the notifications]
 
