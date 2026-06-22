@@ -4,7 +4,7 @@
 * [STA work](https://github.com/orgs/cs3org/projects/3) status update
 * Spec work
   * Tagging OCM version 1.4 + publishing to Datatracker
-* Preparation for IETF
+* Preparation for IETF 126
   * Agenda: do we want an intro about short history and where we stand?
   * Spec format: mix of OpenAPI, JSON, and I-D. Where do we want to go?
   * Look into talking to M. Nottingham for the `/.well-known/ocm` endpoint?
