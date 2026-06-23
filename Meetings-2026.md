@@ -11,6 +11,26 @@
   * Look into talking to M. Nottingham for the `/.well-known/ocm` endpoint?
   * Ongoing work: are we doing OK in terms of timing? What is the process of reviewing the text, once we get in all the capabilities we have in mind? [i.e. after we sort out the notifications]
 
+### Present
+
+- Jörn Dryer
+- Micke Nordin
+- Richard Freitag
+- Enrique P. Arnaud
+- Giuseppe Lo Presti
+
+
+### Minutes
+- [STA work](https://github.com/orgs/cs3org/projects/3) status update
+  M8 is complete, except for the CERNBox part, Mahdi will work on that. http-sig and token exchange has been merged along with some minor PR:s in Nextcloud, like OCM Notification received event.
+  OpenCloud,CERNBox and oCis should be able to use the same http-sig implementation, hopefully before October.
+- Spec work
+  Version 1.4 tagged.
+  Notifications is next. We should have an IANA registry for notifications.
+  We should also have an IANA registry for resourceTypes and protocols, with files, folder; and webdav, webapp and ssh as the initial content.
+- Preparation for IETF 126
+  Different formats of the spec: I-D is the normative one, spec.yaml is essential for implementors, and the json schema is also useful, but when the I-D is published we should make sure it is up to date.
+
 ## Date: 2026-06-09 11:00 CEST
 
 ### Agenda
