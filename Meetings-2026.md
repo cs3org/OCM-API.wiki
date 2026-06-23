@@ -30,6 +30,7 @@
   We should also have an IANA registry for resourceTypes and protocols, with files, folder; and webdav, webapp and ssh as the initial content.
 - Preparation for IETF 126
   Different formats of the spec: I-D is the normative one, spec.yaml is essential for implementors, and the json schema is also useful, but when the I-D is published we should make sure it is up to date.
+  Call for adoption of the OCM-IP and OCM-MLS documents should be done.
 
 ## Date: 2026-06-09 11:00 CEST
 
