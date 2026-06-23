@@ -3,8 +3,9 @@
 ### Agenda
 * [STA work](https://github.com/orgs/cs3org/projects/3) status update
 * Spec work
-  * Tagging OCM version 1.4 + publishing to Datatracker
+  * OCM version 1.4 was tagged and published to Datatracker
 * Preparation for IETF 126
+  * Our slot is on Tuesday at 9:00, https://datatracker.ietf.org/meeting/126/agenda#agenda-day-2026-07-21
   * Agenda: do we want an intro about short history and where we stand?
   * Spec format: mix of OpenAPI, JSON, and I-D. Where do we want to go?
   * Look into talking to M. Nottingham for the `/.well-known/ocm` endpoint?
