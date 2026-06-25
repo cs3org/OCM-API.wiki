@@ -85,7 +85,7 @@
         - Should all permissions (version history, trashbin, etc.) map to the `read`/`write` permissions we have in OCM, or be more fine-grained?
         - Giuseppe: this is pure WebDAV, though may be specific to ownCloud/Nextcloud
         - Micke: there is an RFC for versioning in WebDAV
-        - Checked offline: WebDAV "extensions for versions" is not used by any of the EFSSs out there. ownCloud/Nextcloud have their proprietary API, which makes interoperability essentially broken.
+        - Checked offline: WebDAV [extensions for versions](http://webdav.org/specs/rfc3253.html) is not used by any of the EFSSs out there. ownCloud/Nextcloud have their proprietary API, which makes interoperability essentially broken.
 
 
 ## Date: 2026-05-26 11:00 CEST
