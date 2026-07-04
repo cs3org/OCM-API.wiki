@@ -19,6 +19,6 @@ This page summarizes the current understanding of different aspects of the OCM s
 | Requesting to share                              | Spec       | No implementations yet                                               |
 | Sharing to federations                           | Spec       | Dedicated I-D spec exists, no implementations yet                    |
 | Sharing to groups [Issue](https://github.com/cs3org/OCM-API/issues/270) | Concept | Discussions ongoing                              |
-| DNS-based discovery via TXT records [Issue](https://github.com/cs3org/OCM-API/issues/141) | Concept   | Was in the spec, no impl.    |
+| DNS-based discovery [Issue](https://github.com/cs3org/OCM-API/issues/141) | Concept | Was in the spec, no implementations available  |
 | [Publishing of datasets](https://github.com/cs3org/OCM-API/pull/196) | Concept | Spec proposal                                       |
 | [Journaling / listing shares](https://github.com/cs3org/OCM-API/pull/353) | Concept | Spec proposal                                  |
