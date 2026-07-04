@@ -1,6 +1,6 @@
 This page summarizes the current understanding of different aspects of the OCM specifications and the existing implementations
 
-| Spec aspect                                      | Status     | Usage and maturity                                                   |
+| Capability                                       | Status     | Usage and maturity                                                   |
 | ------------------------------------------------ | ---------- | -------------------------------------------------------------------- |
 | Discovery endpoint                               | Production | ownCloud on v1.1 format, others incl. CERNBox and Nextcloud on v1.2+ |
 | Invite endpoint                                  | Production | All known implementations can interoperate                           |
