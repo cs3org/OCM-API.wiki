@@ -1,3 +1,23 @@
+## Date: 2026-07-07 11:00 CEST
+
+### Agenda
+* [STA work](https://github.com/orgs/cs3org/projects/3) status update
+* Spec work
+  * IANA Registries to be merged
+  * Thibault's comments: we should address them before the in-person meeting
+  * Datatracker is read-only as of now, Giuseppe can upload new version(s) to the Datatracker on Monday 2026-07-20
+* Preparation for IETF 126
+  * Reminder that our slot is on Tuesday at 9:00, https://datatracker.ietf.org/meeting/126/agenda#agenda-day-2026-07-21
+  * Possible talks for the WG meeting:
+    * Intro [chairs]
+    * OCM state of art and roadmap [Giuseppe]
+    * IANA Registries [Micke]
+    * Sharing webapps and OCM-IP [Micke]
+    * Update on Notifications [Giuseppe]
+    * Update on Federation and MLS over OCM notifications [Micke]
+    * What would the vendors like to present?
+
+
 ## Date: 2026-06-23 11:00 CEST
 
 ### Agenda
