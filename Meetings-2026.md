@@ -3,7 +3,7 @@
 ### Agenda
 * [STA work](https://github.com/orgs/cs3org/projects/3) status update
 * Spec work
-  * IANA Registries to be merged
+  * IANA Registries merged
   * Thibault's comments: we should address them before the in-person meeting
   * Datatracker is read-only as of now, Giuseppe can upload new version(s) to the Datatracker on Monday 2026-07-20
 * Preparation for IETF 126
