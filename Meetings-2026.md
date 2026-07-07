@@ -17,16 +17,13 @@
     * Update on Federation and MLS over OCM notifications [Micke]
     * What would the vendors like to present?
 
-
 ### Present
-
 - Julian Koberg
 - Rasmus Welinder
 - Micke Nordin
 - Richard Freitag
 - Enrique P. Arnaud
 - Giuseppe Lo Presti
-
 
 ### Minutes
 * [STA work](https://github.com/orgs/cs3org/projects/3) status update
@@ -36,7 +33,6 @@
   * 1.4.0 was tagged and uploaded to the datatracker. The Github release was published after the meeting.
   * We now have several IANA registries that grant the ability to extend the spec.
   * TODO: Notifications and group/life cycle. Should groups stay opaque, or should you know who are in the group? At the very least we need a notification on the removal of the last user.
-
 * IETF 126
   * Any presentations need to be submitted to the datatracker to end up in the agenda.
     Micke and Giuseppe will submit according to the suggestion above. We hope that all vendors will present something, even just a short statement about commitment to OCM.
@@ -46,6 +42,7 @@
       3. Change SHOULD to MUST for http-sig in invite flow - Micke will fix
     then we will upload a new version to the datatracker.
   * Side meeting: Let's register one on the Tuesday, in the afternoon, for overflow discussions.
+
 
 ## Date: 2026-06-23 11:00 CEST
 
