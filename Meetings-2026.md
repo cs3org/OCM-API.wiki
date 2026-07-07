@@ -18,6 +18,36 @@
     * What would the vendors like to present?
 
 
+### Present
+
+- Julian Koberg
+- Rasmus Welinder
+- Micke Nordin
+- Richard Freitag
+- Enrique P. Arnaud
+- Giuseppe Lo Presti
+
+
+### Minutes
+* [STA work](https://github.com/orgs/cs3org/projects/3) status update
+  * M8 is nearing completion, CERNBox is on track to merge webapp receiving soon. Micke will reference the spec work in the report.
+  * M9 is up next, the web-based federation validator, while M10, the spec text work, will run through the completion of the STA project.
+
+* spec work
+  * 1.4.0 was tagged and uploaded to the datatracker, but the Github release is still pending.
+  * We now have several IANA registers that grants the ability to extend the spec.
+  * TODO: Notifications and group/life cycle. Should groups stay opaque, or should you know who are in the group? At the very least we need a notification on the removal of the last user.
+
+* IETF 126
+  * Any presentations needs to submitted to the datatracker to end up in the agenda.
+    Micke and Giuseppe will submit according to the suggestion above. We hope that all vendors will present something, even just a short statement about commitment to OCM.
+  * datatracker is read only until Monday of IETF 126, we will use the time to polish and fix Thibaut's comments:
+      1. Alphabetical order of terms, and remove duplicates - Giuseppe will fix
+      2. Clean up the OCM address example, and reference base64 spec to specify which one we are using - Micke will fix
+      3. Change SHOULD to MUST for http-sig in invite flow - Micke will fix
+    then we will upload a new version to the datatracker.
+  * Side meeting: Let's register one on the Tuesday, in the afternoon, for overflow discussions.
+
 ## Date: 2026-06-23 11:00 CEST
 
 ### Agenda
