@@ -1,3 +1,13 @@
+## Date: 2026-08-25 11:00 CEST
+
+### Agenda
+* [STA work](https://github.com/orgs/cs3org/projects/3) status update
+* IETF Review
+* Upcoming events
+  * Nextcloud conference
+  * EOSC Symposium 2026
+* AOB: next meeting
+
 ## Date: 2026-07-07 11:00 CEST
 
 ### Agenda
