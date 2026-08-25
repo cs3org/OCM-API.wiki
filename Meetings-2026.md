@@ -28,11 +28,10 @@
     * What would the vendors like to present?
 
 ### Present
-- Julian Koberg
-- Rasmus Welinder
+- Mahdi Baghbani
+- Jörn Dreyer
 - Micke Nordin
 - Richard Freitag
-- Enrique P. Arnaud
 - Giuseppe Lo Presti
 
 ### Minutes
