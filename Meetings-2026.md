@@ -16,7 +16,7 @@
 - Richard Freitag
 - Giuseppe Lo Presti
 
-### Notes
+### Minutes
 * [STA work](https://github.com/orgs/cs3org/projects/3) status update
 M9 is going on, will be finished by end of month. Where should we host the test suite/open OCM endpoint? We should host it at an institution, either SUNET or CERN is fine. OpenCloud has a new employee that can be dedicated to OCM.
 
