@@ -28,8 +28,10 @@ We will merge notifications and the threat model, and polish in pr:s. We are loo
 
 * Upcoming events
   * Nextcloud conference
+
     Micke will hold a 30 minute talk on recent OCM developments, and a BoF regarding a roadmap for OCM in Nextcloud.
   * EOSC Symposium 2026
+
     Micke and Giuseppe are going. Perhaps Richard too.
 * AOB: next meeting
 
