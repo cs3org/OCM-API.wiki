@@ -18,10 +18,10 @@
 
 ### Minutes
 * [STA work](https://github.com/orgs/cs3org/projects/3) status update
-M9 is going on, will be finished by end of month. Where should we host the test suite/open OCM endpoint? We should host it at an institution, either SUNET or CERN is fine. OpenCloud has a new employee that can be dedicated to OCM.
+M9 is going on, will be finished by end of month. Where should we host the test suite/open OCM endpoint? We should host it at an institution, either SUNET or CERN is fine. SUNET can support MyAccessId logins.
 
 * IETF call for adoption of OCM-MLS and OCM-IP
-Everyone should make sure to reply to Thibault's both emails to the list.
+Everyone should make sure to reply to Thibault's both emails to the list. Both drafts were briefly discussed.
 
 * IETF Review
 We will merge notifications and the threat model, and polish in pr:s. We are looking for reviewers, especially related to security. Giuseppe will send a mail to http-dir for a review regarding .well-known. IANA will take a look at the rest of the IANA conciderations.
@@ -33,9 +33,9 @@ We will merge notifications and the threat model, and polish in pr:s. We are loo
   * EOSC Symposium 2026
 
     Micke and Giuseppe are going. Perhaps Richard too.
-* AOB: next meeting
-
-Next meeting in three weeks.
+* AOB
+  * OpenCloud has a new employee that can be dedicated to OCM.
+  * Next meeting: in three weeks, on September 15th (back to original schedule).
 
 ## Date: 2026-07-07 11:00 CEST
 
