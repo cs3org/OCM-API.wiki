@@ -24,7 +24,7 @@ M9 is going on, will be finished by end of month. Where should we host the test 
 Everyone should make sure to reply to Thibault's both emails to the list.
 
 * IETF Review
-We will merge notifications and the threat model, and polish in pr:s. We are looking for reviewers, especially related to security.
+We will merge notifications and the threat model, and polish in pr:s. We are looking for reviewers, especially related to security. Giuseppe will send a mail to http-dir for a review regarding .well-known. IANA will take a look at the rest of the IANA conciderations.
 
 * Upcoming events
   * Nextcloud conference
