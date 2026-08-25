@@ -8,6 +8,26 @@
   * EOSC Symposium 2026
 * AOB: next meeting
 
+### Present
+- Mahdi Baghbani
+- Jörn Dreyer
+- Micke Nordin
+- Richard Freitag
+- Giuseppe Lo Presti
+
+### Notes
+* [STA work](https://github.com/orgs/cs3org/projects/3) status update
+M9 is going on, will be finished by end of month. Where should we host the test suite/open OCM endpoint? We should host it at an institution, either SUNET or CERN is fine.
+
+* IETF call for adoption of OCM-MLS and OCM-IP
+* IETF Review
+* Upcoming events
+  * Nextcloud conference
+  * EOSC Symposium 2026
+* AOB: next meeting
+
+Next meeting in three weeks.
+
 ## Date: 2026-07-07 11:00 CEST
 
 ### Agenda
@@ -28,10 +48,11 @@
     * What would the vendors like to present?
 
 ### Present
-- Mahdi Baghbani
-- Jörn Dreyer
+- Julian Koberg
+- Rasmus Welinder
 - Micke Nordin
 - Richard Freitag
+- Enrique P. Arnaud
 - Giuseppe Lo Presti
 
 ### Minutes
