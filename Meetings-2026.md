@@ -1,3 +1,15 @@
+## Date: 2026-09-15 11:00 CEST
+
+### Agenda
+* STA work wrap-up
+* Issues: https://github.com/cs3org/OCM-API/issues/392
+* Upcoming events
+  * Nextcloud conference
+  * IETF interim meeting
+  * EOSC Symposium 2026
+* AOB
+
+
 ## Date: 2026-08-25 11:00 CEST
 
 ### Agenda
