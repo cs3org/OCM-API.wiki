@@ -8,6 +8,7 @@
   * IETF interim meeting
   * EOSC Symposium 2026
 * AOB
+  * https://opencloudmesh.org (and .net, and .com, and .de) is back, courtesy of ownCloud
 
 
 ## Date: 2026-08-25 11:00 CEST
