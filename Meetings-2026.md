@@ -7,6 +7,7 @@
   * Nextcloud conference
   * IETF interim meeting
   * EOSC Symposium 2026
+* Security review
 * AOB
   * https://opencloudmesh.org (and .net, and .com, and .de) is back, courtesy of ownCloud
 
