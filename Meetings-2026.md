@@ -11,6 +11,42 @@
 * AOB
   * https://opencloudmesh.org (and .net, and .com, and .de) is back, courtesy of ownCloud
 
+### Present
+- Enrique Perez
+- Mahdi Baghbani
+- Julian Koberg
+- Micke Nordin
+- Richard Freitag
+- Giuseppe Lo Presti
+- Rasmus Welander
+- Guido Aben
+- aLEX
+- Emile Stephan
+
+### Minutes
+* STA work wrap-up
+Project has been reported, and STA was happy and may offer us an extension. We will book a meeting with STA regarding this.
+* Spec work
+   * Call for adopton of OCM-MLS and OCM-IP was successful.
+   * Guido will read through the spec text and do an editorial pass
+   * Security review
+     ownCloud will get going on this. 
+     CERN security team has been asked to take a look too.
+* Issues: https://github.com/cs3org/OCM-API/issues/392
+Requirements should be moved out from protocols, since they have to agree over protocols anyway. Some requirements can not agree though, since ssh can not exchange token. This will be discussed in Nextcloud Community Conference, and we will revisit this later.
+* Upcoming events
+  * Nextcloud conference
+    Micke will hold a presentation, and a BoF for the OCM roadmap in Nextcloud.
+  * IETF interim meeting
+    An interim will be scheduled ahead of the next IETF meeting.
+  * EOSC Symposium 2026
+    None of our lightning talks were accepted, but we will have presence in the booths. We will make a video where SUNET share a Jupyter notebook to CernBOX.
+  * EOSC AAI group meeting
+    Micke and Giuseppe will attend the EOSC AAI meeting on the 25:th to discuss OCM-MLS.
+* AOB
+  * https://opencloudmesh.org (and .net, and .com, and .de) is back, courtesy of ownCloud
+  * Hybrid meeting between CS3 can hopefully happen during IETF in Kuala Lumpur, since the meetings happen on the same dates.
+  * Welcome to Emile Stephan from Orange
 
 ## Date: 2026-08-25 11:00 CEST
 
