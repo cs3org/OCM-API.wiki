@@ -6,7 +6,11 @@
 * Upcoming events
   * [EOSC Symposium 2026](https://indico.global/event/18268/timetable/#20261014)
   * [SIG-CISS meeting](https://wiki.geant.org/spaces/CISS/pages/1603469354/18th+SIG-CISS+Meeting+in+collaboration+with+SIG-NGN)
+* AOB
 
+### Present
+
+### Minutes
 
 
 ## Date: 2026-09-15 11:00 CEST
