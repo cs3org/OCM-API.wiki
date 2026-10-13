@@ -9,8 +9,64 @@
 * AOB
 
 ### Present
+- Mahdi Baghbani
+- Julian Koberg
+- Kate (Nextcloud)
+- Viktar (OpenCloud)
+- Richard Freitag
+- Giuseppe Lo Presti
+- Rasmus Welander
+- Diogo Castro
+- aLEX
 
 ### Minutes
+* Housekeeping
+  - Zoom user "aLEX" was put into the waiting room, since we assume it was a bot and consent (to the recording/meeting) was neither asked nor given.
+* Sovereign Tech work
+  - The project will likely be extended until the end of the year.
+  - A new proposal is being negotiated.
+  - Porting features with the help of coding agents.
+* Specs status update (Giuseppe)
+  - Text is roughly complete, looking for editorial review.
+  - Note that no implementation currently implements notifications correctly.
+    - ownCloud / Nextcloud cross-notifications are broken.
+* Update from Mahdi (SovereignTech work)
+  - Fixed a lot of inconsistencies.
+  - The invitation string is now more precisely specified: it is base64-encoded and contains the token and the provider ID (FQDN).
+  - OCM Go reference implementation is used to test between instances and fix issues one by one.
+  - Request for share needs HTTP signatures (httpsig) enabled, since it induces an action on the server.
+  - WAYF pages for Nextcloud, CERNBox and OpenCloud.
+  - A video will be published during the EOSC Symposium.
+  - Web app sharing: trying to get it up and running with Jupyter.
+* Security review (Julian)
+  - A security review of the protocol has been done by Kiteworks.
+    - Results will be sent to the mailing list.
+  - The protocol is safe if all security measures are adopted, but the use of SHOULD might be a problem.
+  - OCM 2.0 would move all SHOULDs to MUSTs.
+    - Positive feedback from ownCloud and Nextcloud.
+* Upcoming meetings where OCM is presented
+  - EOSC Symposium: demo video being finalized.
+  - SIG-CISS: Richard will present OCM, Giuseppe offered help and will attend remotely.
+  - The IETF WG chairs will announce an interim meeting soon, likely to take place on Nov 10th, to discuss what to do towards the Last Call process.
+* Nextcloud's new sharing system (Kate)
+  - Nextcloud has worked on a new sharing system, which is supposed to be done very soon and should also support federation.
+  - Talked about what Nextcloud wants from OCM as a sharing system:
+    - Efficiency needs to be improved.
+    - Main challenge: the new sharing system is modular, with more than files that can be shared; a single share can have multiple recipients and multiple sources that are not of the same type.
+  - Some parts were already discussed at the interim meeting, e.g. request to share; the proposal is coalesced requests.
+  - Discussion about atomic operations in single HTTP requests.
+    - Some consensus among the attendees that the added complexity of supporting coalesced arrays of requests in the OCM protocol outweighs the potential efficiency. Implementations can drive the array of requests on the client side without requiring the protocol to natively handle arrays of requests and multi-state arrays of responses.
+    - Topic to be taken to the mailing list.
+* geant.dev/ocm
+  - Presented [geant.dev/ocm](https://geant.dev/ocm) and asked people to request access.
+  - Without institutional ID, you can create one at [eduid.se](https://eduid.se) with your regular e-mail address
+  - It was compared to the Docker-based test suite and welcomed as a complement between the test suite and the production federation.
+
+### Action items
+- [ ] Giuseppe: send the results of the Kiteworks security review to the mailing list.
+- [ ] All: review the spec by 10 November, ahead of the IETF interim.
+- [ ] Kate: Take the discussion on atomic operations in single HTTP requests to the mailing list.
+- [ ] Interested parties: request access to geant.dev/ocm.
 
 
 ## Date: 2026-09-15 11:00 CEST
