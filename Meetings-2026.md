@@ -55,7 +55,7 @@
     - Main challenge: the new sharing system is modular, with more than files that can be shared; a single share can have multiple recipients and multiple sources that are not of the same type.
   - Some parts were already discussed at the interim meeting, e.g. request to share; the proposal is coalesced requests.
   - Discussion about atomic operations in single HTTP requests.
-    - Some consensus among the attendees that the added complexity of supporting coalesced arrays of requests in the OCM protocol outweighs the potential efficiency. Implementations can drive the array of requests on the client side without requiring the protocol to natively handle arrays of requests and multi-state arrays of responses.
+    - Some consensus among the attendees that the added complexity of supporting arrays of requests in the OCM protocol outweighs the potential efficiency. Implementations can drive the array of requests on the client side, without requiring the protocol to natively handle arrays of requests and multi-state arrays of responses.
     - Topic to be taken to the mailing list.
 * geant.dev/ocm
   - Presented [geant.dev/ocm](https://geant.dev/ocm) and asked people to request access.
@@ -65,7 +65,7 @@
 ### Action items
 - [ ] Giuseppe: send the results of the Kiteworks security review to the mailing list.
 - [ ] All: review the spec by 10 November, ahead of the IETF interim.
-- [ ] Kate: Take the discussion on atomic operations in single HTTP requests to the mailing list.
+- [ ] Kate: Take the discussion on multiple atomic operations in single HTTP requests to the mailing list.
 - [ ] Interested parties: request access to geant.dev/ocm.
 
 
