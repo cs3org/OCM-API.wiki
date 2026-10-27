@@ -1,3 +1,13 @@
+## Date: 2026-10-26 11:00 CET
+
+### Agenda
+* Security review and poll
+* Spec work
+  * https://github.com/cs3org/OCM-API/pull/417
+  * https://github.com/cs3org/OCM-API/pull/419
+  * https://github.com/cs3org/OCM-API/pull/421
+* AOB
+
 ## Date: 2026-10-13 11:00 CEST
 
 ### Agenda
