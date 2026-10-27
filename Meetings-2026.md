@@ -6,6 +6,8 @@
   * https://github.com/cs3org/OCM-API/pull/417
   * https://github.com/cs3org/OCM-API/pull/419
   * https://github.com/cs3org/OCM-API/pull/421
+* IETF update
+  * [Interim meeting confirmed](https://datatracker.ietf.org/meeting/interim-2026-ocm-03/session/ocm), 10 Nov at 16:30 CET
 * AOB
 
 ## Date: 2026-10-13 11:00 CEST
