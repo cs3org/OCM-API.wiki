@@ -10,6 +10,42 @@
   * [Interim meeting confirmed](https://datatracker.ietf.org/meeting/interim-2026-ocm-03/session/ocm), 10 Nov at 16:30 CET
 * AOB
 
+### Present
+- Rasmus Welander
+- Roman Perekhod
+- Giuseppe Lo Presti
+- Richard Freitag
+- Viktar
+
+### Minutes
+* OCM 2.0 poll
+  - Results: 8% flag, 60% must, 32% no answer (25 out of 70).
+  - Conclusion: close the poll and amend the spec to go for 2.0.
+  - We publish a spec that is 2.0 before the last call before the interim meeting.
+  - Implementers should be ready for a lot of work and put it into their roadmaps.
+  - ownCloud: other people will make the decision about implementing 2.0.
+  - `protocol.name` would be able to identify whether a peer uses v2.0 of the spec or 1.x.
+* Sovereign Tech work
+  - The project is officially finished, and we are waiting for the extension to be approved.
+* Spec work
+  - [#419](https://github.com/cs3org/OCM-API/pull/419) (spec for `opengeomesh`): good to go and can be merged.
+  - [#421](https://github.com/cs3org/OCM-API/pull/421) (improved notification of removed user): scope change to `CONTACT_REMOVED`.
+    - Discussed whether the notification is clear enough for the two scenarios: a user stops a collaboration vs. a user has left the organization.
+    - Consensus: rename `localUserId` to `targetUserId`.
+  - [#417](https://github.com/cs3org/OCM-API/pull/417) (distributed Directory Service): a bigger issue that still needs to be discussed, but should be moved into the spec before the interim meeting.
+    - The proposed change would simplify the nodes of the federation, with the directory service fully distributed at the OCM level.
+    - To be compared with existing federation infrastructures such as MyAccessID and eduGAIN/REFEDS.
+
+### Action items
+- [ ] Close the OCM 2.0 poll and amend the spec to go for 2.0.
+- [ ] Publish a spec that is 2.0 before the last call before the interim meeting.
+- [ ] Continue the discussion on #417 and move it into the spec before the interim meeting.
+- [x] Merge #419 (merged 2026-10-30).
+- [x] Rename `localUserId` to `targetUserId` in #421 (merged 2026-11-06).
+- [ ] Giuseppe: propose some slides to present.
+- [ ] v2 preparation.
+
+
 ## Date: 2026-10-13 11:00 CEST
 
 ### Agenda
