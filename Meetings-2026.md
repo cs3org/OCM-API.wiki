@@ -2,12 +2,13 @@
 
 ### Agenda
 * Debrief of IETF interim meeting ([notes](https://notes.ietf.org/notes-ietf-interim-2026-ocm-03-ocm))
+  * Actions done after the meeting: tagged a 1.5.1 release for the Datatracker, merged outstanding work around MLS and Distributed Directory
 * Spec work
   * Mahdi's stack https://github.com/cs3org/OCM-API/pull/443
   * Return code for Notifications, https://github.com/cs3org/OCM-API/issues/450
   * Move Requirements out of protocols? https://github.com/cs3org/OCM-API/issues/392
   * Complete OpenAPI spec, https://github.com/cs3org/OCM-API/issues/435
-  * Editorial work (drop legacy, rename definition), https://github.com/cs3org/OCM-API/issues/420, https://github.com/cs3org/OCM-API/issues/431
+  * Editorial work (drop legacy, rename definition, resolve idnits), https://github.com/cs3org/OCM-API/issues/420, https://github.com/cs3org/OCM-API/issues/431
 * AOB
 
 ### Present
