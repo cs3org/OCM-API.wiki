@@ -31,7 +31,7 @@
 * Move requirements out of protocol. We cant, requirements are not protocol agnostic, even though it looks like that for webapp and webdav. ssh for instace can not accept `must-exchange-token`.
  
 * STA work
-  * We dispatched all the tasks. We don't have to worry about sending PR:s to ownCloud oCis because thay have not decided how to do the migration to the newer formats.
+  * We dispatched all the tasks. We don't have to worry about sending PR:s to ownCloud oCis because they have not decided how to do the migration to the newer formats.
 
 ## Date: 2026-10-26 11:00 CET
 
