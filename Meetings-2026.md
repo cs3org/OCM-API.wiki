@@ -1,6 +1,6 @@
 ## Date: 2026-11-24 11:00 CET
 
-## Agenda
+### Agenda
 * Debrief of IETF interim meeting ([notes](https://notes.ietf.org/notes-ietf-interim-2026-ocm-03-ocm))
 * Spec work
   * Mahdi's stack https://github.com/cs3org/OCM-API/pull/443
@@ -9,6 +9,11 @@
   * Complete OpenAPI spec, https://github.com/cs3org/OCM-API/issues/435
   * Editorial work (drop legacy, rename definition), https://github.com/cs3org/OCM-API/issues/420, https://github.com/cs3org/OCM-API/issues/431
 * AOB
+
+### Present
+
+### Minutes
+
 
 ## Date: 2026-10-26 11:00 CET
 
