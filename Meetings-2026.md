@@ -11,13 +11,27 @@
   * Editorial work (drop legacy, rename definition, resolve idnits), https://github.com/cs3org/OCM-API/issues/420, https://github.com/cs3org/OCM-API/issues/431
 * STA Work
 * CTF for MLS
-  * https://ctf.drive.test.sunet.se/
+  * From Friday you can participate in a friendly CTF: https://ctf.drive.test.sunet.se/
 * AOB
+  * Ron has a question about third party directory providers, perhaps we need to clarify this in the spec. In MLS-mode it is a completly distributed matter at least.
 
 ### Present
+* Giuseppe Lo Presti
+* Rasmus Welander
+* Julian koberg
+* Micke Nordin
 
 ### Minutes
-
+* IETF interim meeting
+  * We can start WGLC early next year for the OCM-core
+  * Notes available, datatracker linked below
+  * We will merge the current PR:s and then publish a new draft, and then we can get http-dir early review.
+* Mahdis stack
+  * All conficts are handled now, the only thing we need to fix is 201 -> 202 for notifications, which can be done separately.
+* Move requirements out of protocol. We cant, requirements are not protocol agnostic, even though it looks like that for webapp and webdav. ssh for instace can not accept `must-exchange-token`.
+ 
+* STA work
+  * We dispatched all the tasks. We don't have to worry about sending PR:s to ownCloud oCis because thay have not decided how to do the migration to the newer formats.
 
 ## Date: 2026-10-26 11:00 CET
 
