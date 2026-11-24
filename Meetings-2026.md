@@ -25,13 +25,12 @@
 * IETF interim meeting
   * We can start WGLC early next year for the OCM-core
   * Notes available, datatracker linked below
-  * We will merge the current PR:s and then publish a new draft, and then we can get http-dir early review.
+  * We will merge the current PR:s and then publish a new Draft, and then we can get HTTP-DIR early review.
 * Mahdis stack
   * All conficts are handled now, the only thing we need to fix is 201 -> 202 for notifications, which can be done separately.
-* Move requirements out of protocol. We cant, requirements are not protocol agnostic, even though it looks like that for webapp and webdav. ssh for instace can not accept `must-exchange-token`.
- 
+* Move requirements out of protocol. We can't, requirements are not protocol agnostic, even though it looks like that for webapp and webdav. ssh for instace can not accept `must-exchange-token`.
 * STA work
-  * We dispatched all the tasks. We don't have to worry about sending PR:s to ownCloud oCis because they have not decided how to do the migration to the newer formats.
+  * We dispatched all the tasks. We don't have to worry about sending PR:s to ownCloud oCIS because they have not decided how to do the migration to the newer formats.
 
 ## Date: 2026-10-26 11:00 CET
 
