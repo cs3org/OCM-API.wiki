@@ -9,6 +9,9 @@
   * Move Requirements out of protocols? https://github.com/cs3org/OCM-API/issues/392
   * Complete OpenAPI spec, https://github.com/cs3org/OCM-API/issues/435
   * Editorial work (drop legacy, rename definition, resolve idnits), https://github.com/cs3org/OCM-API/issues/420, https://github.com/cs3org/OCM-API/issues/431
+* STA Work
+* CTF for MLS
+  * https://ctf.drive.test.sunet.se/
 * AOB
 
 ### Present
