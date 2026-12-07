@@ -2,6 +2,8 @@
 
 ### Agenda
 * STA update
+  * MLS prototype
+  * Notifications in Nextcloud and CERNBox
 * Spec work
   * Thibault's review, https://github.com/cs3org/OCM-STA/issues/62
   * Capability for granular permissions, https://github.com/cs3org/OCM-API/issues/466
