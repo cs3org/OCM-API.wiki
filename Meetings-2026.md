@@ -8,7 +8,7 @@
   * Thibault's review, https://github.com/cs3org/OCM-STA/issues/62
   * Capability for granular permissions, https://github.com/cs3org/OCM-API/issues/466
 * EOSC EFSS WG meeting
-  * Next one on 2026-12-16, topic of the day: Directory Service. Giuseppe prepared a [presentation](https://eosc.cernbox.cern.ch/s/kafsSWSPkesLM5X) to be shared with the WG.
+  * Next one on 2026-12-16, topic of the day: Directory Service. Giuseppe prepared a [presentation](https://eosc.cernbox.cern.ch/s/kafsSWSPkesLM5X) as material to be shared with the WG ahead of the meeting.
 * AOB: what about having next meeting on 2027-01-12?
 
 ## Date: 2026-11-24 11:00 CET
