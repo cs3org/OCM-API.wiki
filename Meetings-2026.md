@@ -4,13 +4,38 @@
 * STA update
   * MLS prototype
   * Notifications in Nextcloud and CERNBox
+  * Feedback form submitted to SovereignTech
 * Spec work
   * Thibault's review, https://github.com/cs3org/OCM-STA/issues/62
   * Capability for granular permissions, https://github.com/cs3org/OCM-API/issues/466
-  * Feedback form submitted to SovereignTech
 * EOSC EFSS WG meeting
   * Next one on 2026-12-16, topic of the day: Directory Service. Giuseppe prepared a [presentation](https://eosc.cernbox.cern.ch/s/kafsSWSPkesLM5X) as material to be shared with the WG ahead of the meeting.
 * AOB: what about postponing next meeting to 2027-01-12?
+
+### Present
+* Giuseppe Lo Presti
+* Rasmus Welander
+* Julian koberg
+* Micke Nordin
+* Richard Freitag
+* Mahdi Baghbani
+* Guido Aben
+
+### Minutes
+* STA update
+  * MLS prototype
+   * Work is mostly done, a few small bugs was found during a CTF, but nothing structural. Will do some improvements, but can be submitted to STA already.
+  * Notifications in Nextcloud and CERNBox
+   * Notifications merged in Nextcloud and has advanced quite a bit in reva and pr:s are ready for OpenCloud and will be ported to ownCloud.
+  * Feedback form submitted to SovereignTech, the answer to their question was that their administration requirements are very reasonable.
+* Spec work
+  * Thibault's review, https://github.com/cs3org/OCM-STA/issues/62
+   - Mahdi has addressed about half of the points already, there is one issue per point in Github. After it is fixed, we will publish -09 version of the core draft.
+  * Capability for granular permissions, https://github.com/cs3org/OCM-API/issues/466
+   - Micke raised the question that this is not a negotiation, it is informing the recipient of what it can do. We discuss in the issue.
+* EOSC EFSS WG meeting
+  * Next one on 2026-12-16, topic of the day: Directory Service. Giuseppe prepared a [presentation](https://eosc.cernbox.cern.ch/s/kafsSWSPkesLM5X) as material to be shared with the WG ahead of the meeting.
+* AOB: Next meeting postponed to 2027-01-12!
 
 ## Date: 2026-11-24 11:00 CET
 
