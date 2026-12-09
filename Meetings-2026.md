@@ -15,27 +15,53 @@
 ### Present
 * Giuseppe Lo Presti
 * Rasmus Welander
-* Julian koberg
+* Julian Koberg
 * Micke Nordin
 * Richard Freitag
 * Mahdi Baghbani
 * Guido Aben
 
 ### Minutes
-* STA update
-  * MLS prototype
-   * Work is mostly done, a few small bugs was found during a CTF, but nothing structural. Will do some improvements, but can be submitted to STA already.
-  * Notifications in Nextcloud and CERNBox
-   * Notifications merged in Nextcloud and has advanced quite a bit in reva and pr:s are ready for OpenCloud and will be ported to ownCloud.
-  * Feedback form submitted to SovereignTech, the answer to their question was that their administration requirements are very reasonable.
+* STA update ([milestones](https://github.com/cs3org/OCM-STA/blob/main/milestones.md))
+  * Milestones
+    - An update with the revised milestones will be sent to SovereignTech within a week.
+  * MLS prototype (M12)
+    - Work is mostly done and the prototype is good enough to be submitted to STA. It is built in Nextcloud: it can create groups and perform MLS negotiations, and it comes with a GUI to inspect groups and their state. It cannot yet send shares or do other "normal" operations.
+    - Outcome of the CTF: no one was able to take over the federation. A few small bugs were found, but nothing structural; some improvements will still be done.
+    - Giuseppe prefers a self-contained PoC. The deadline is next year.
+    - Nextcloud is interested in MLS: Micke has been reviewing their PRs and had a design meeting with them. One PR was merged on 2026-12-03.
+  * Notifications in Nextcloud and CERNBox (M11)
+    - Notifications are merged in Nextcloud, where a compliant configuration is possible for notifications as of 1.5 or higher.
+    - Notifications in CERNBox (reva) are already quite advanced.
+    - PRs are ready for OpenCloud, which asked for a change of the API; Julian will have a look. The work will be ported to ownCloud, Mahdi is working on it.
+  * Feedback form submitted to SovereignTech
+    - Giuseppe submitted the form. The answer to their question was that their administration requirements are very reasonable and the process does not create a lot of overhead.
 * Spec work
   * Thibault's review, https://github.com/cs3org/OCM-STA/issues/62
-   - Mahdi has addressed about half of the points already, there is one issue per point in Github. After it is fixed, we will publish -09 version of the core draft.
+    - Thibault identified seven points, with one issue per point on GitHub. Mahdi has addressed about half of them already: points 4 and 5 are done, and point 7 is half-way done.
+    - This resulted in a larger set of PRs, e.g. renaming the share creation notification to share creation, plus changes and simplifications in the Directory Service.
+    - The remaining points should be addressed before the Christmas break; after that, we will publish the -09 version of the core draft.
   * Capability for granular permissions, https://github.com/cs3org/OCM-API/issues/466
-   - Micke raised the question that this is not a negotiation, it is informing the recipient of what it can do. We discuss in the issue.
+    - The question was raised whether this should go into v2.0 of the spec.
+    - Micke raised that this is not a negotiation, but informing the recipient of what it can do. He opposed the proposal as it might expose the `delete` permission to a server; the concern is about older protocol implementations.
+    - The change might fall into v2.0 of the spec, especially if granular permissions are implemented as proposed by Giuseppe.
+    - Micke will write down his objection; we continue the discussion in the issue.
 * EOSC EFSS WG meeting
-  * Next one on 2026-12-16, topic of the day: Directory Service. Giuseppe prepared a [presentation](https://eosc.cernbox.cern.ch/s/kafsSWSPkesLM5X) as material to be shared with the WG ahead of the meeting.
-* AOB: Next meeting postponed to 2027-01-12!
+  * Next one on 2026-12-16, topic of the day: Directory Service. Giuseppe prepared a [presentation](https://eosc.cernbox.cern.ch/s/kafsSWSPkesLM5X) as material to be shared with the WG ahead of the meeting; slide 10 lists the open questions.
+  * Can a centralized Directory Service be supported? Yes, provided that the new standard notifications are used to disseminate the (centrally maintained) list of servers to the other peers: there is no need to centralize the URL of a Directory payload, nor to maintain a service for it. [#453](https://github.com/cs3org/OCM-API/pull/453) (merged) dropped "backwards compatibility".
+  * Micke: SURF implemented a federation of federations through a proxy, which could be interesting to standardize.
+* AOB
+  * Next meeting postponed to 2027-01-12 due to the Christmas break! SovereignTech matters (e.g. the milestone update) will be dealt with next week, outside of this meeting.
+  * CS3 conference: the session needs to be prepared and shaped. Micke submitted two talks, and there are now also contributions from EOSC4All and EOSC Connect. Whether to have a single session will be discussed at the CS3 Committee meeting.
+  * A joint IETF session needs to be organized.
+
+### Action items
+- [ ] Send an update on the revised milestones to SovereignTech (within a week).
+- [ ] Julian to look into the API change requested by OpenCloud.
+- [ ] Address the remaining points of Thibault's review before the Christmas break and publish draft-09.
+- [ ] Micke to write down his objection in [#466](https://github.com/cs3org/OCM-API/issues/466).
+- [ ] Discuss a single CS3 session at the CS3 Committee meeting.
+- [ ] Organize remote video for joint IETF session.
 
 ## Date: 2026-11-24 11:00 CET
 
