@@ -16,8 +16,8 @@ This page summarizes the current understanding of different aspects of the OCM s
 | Enforce `must-use-mfa` requirement               | Prototype  | Partial development in Nextcloud                                     |
 | Sharing of RO-Crates                             | Prototype  | Demonstrated in CERNBox for EOSC Data Commons                        |
 | Sharing of Maps via custom GIS-specific protocol | Prototype  | Being developed in connection with Open Geospatial Consortium (OGC)  |
-| Requesting to share                              | Spec       | No implementations yet                                               |
-| Sharing to communities (federated groups)        | Spec       | Dedicated I-D spec exists, no implementations yet                    |
+| Sharing to communities (federated groups)        | Prototype  | PoC exists for Nextcloud                                             |
 | Sharing to groups                                | Spec       | No implementations yet                                               |
-| DNS-based discovery [Issue](https://github.com/cs3org/OCM-API/issues/141) | Concept | Was in the spec, no implementations available  |
+| Requesting to share                              | Spec       | No implementations yet                                               |
 | Distributed Directory Service                    | Spec       | No implementations yet                                               |
+| DNS-based discovery ([Issue](https://github.com/cs3org/OCM-API/issues/141)) | Concept | Was in the spec, no implementations available|
